@@ -571,6 +571,9 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://rajutools.netlify.app/bill">
+    <!-- Google AdSense Verification -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2104663140030820" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -630,7 +633,7 @@
 
                 <div class="grp-label">Phone & Email</div>
                 <div class="grid-2">
-                    <input type="text" id="v-phone" value="+91 98765 43210" oninput="saveVendorProfile(); render()" placeholder="Phone">
+                    <input type="text" id="v-phone" value="" oninput="saveVendorProfile(); render()" placeholder="Enter Phone Number">
                     <input type="text" id="v-email" value="info@rajuelectronics.com" oninput="saveVendorProfile(); render()" placeholder="Email">
                 </div>
 
@@ -705,7 +708,7 @@
             <!-- TAB 4: BANK & PAYMENT QR -->
             <div id="tab-4" class="tab-body">
                 <div class="grp-label">UPI ID for Live Scan-to-Pay QR</div>
-                <input type="text" id="m-upi-id" value="9876543210@paytm" oninput="saveVendorProfile(); render()" placeholder="UPI ID (e.g. 9876543210@paytm)">
+                <input type="text" id="m-upi-id" value="sample@upi" oninput="saveVendorProfile(); render()" placeholder="UPI ID (e.g. yourname@upi)">
 
                 <div class="grp-label">Authorized Signatory Name</div>
                 <input type="text" id="m-sign-name" value="Raju Jatapara (Proprietor)" oninput="saveVendorProfile(); render()" placeholder="Signatory Name">
@@ -764,7 +767,7 @@
                             <h2 id="d-v-name">Raju Electronics & Hardware</h2>
                             <p id="d-v-tagline">All Electricals, Hardware & Retail Goods</p>
                             <p id="d-v-address">Shop #12, Commercial Complex, Main Market</p>
-                            <p><b>Phone:</b> <span id="d-v-phone">+91 98765 43210</span> | <b>Email:</b> <span id="d-v-email">info@rajuelectronics.com</span></p>
+                            <p><b>Phone:</b> <span id="d-v-phone">-</span> | <b>Email:</b> <span id="d-v-email">info@example-shop.com</span></p>
                         </div>
                     </div>
 
@@ -811,7 +814,7 @@
                             <img id="d-upi-img" src="" style="width:70px; height:70px; border:1px solid #ddd; padding:2px; border-radius:4px">
                             <div style="font-size:10px">
                                 <b>Scan & Pay UPI</b><br>
-                                <span id="d-upi-id">9876543210@paytm</span>
+                                <span id="d-upi-id">sample@upi</span>
                             </div>
                         </div>
                     </div>
@@ -1137,6 +1140,137 @@
             window.print();
         }
     </script>
+
+    <style id="tool-seo-guide-styles">
+        .tool-seo-guide {
+            max-width: 1160px;
+            margin: 40px auto 30px;
+            padding: 28px 24px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(251, 191, 36, 0.18);
+            border-radius: 16px;
+            color: #e2e8f0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            box-sizing: border-box;
+        }
+        .tool-seo-guide * { box-sizing: border-box; }
+        .tool-seo-guide h2 {
+            color: #fbbf24;
+            font-size: 1.45rem;
+            margin: 0 0 8px;
+            font-weight: 700;
+        }
+        .tool-seo-guide .guide-sub {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin: 0 0 20px;
+        }
+        .tool-seo-guide h3 {
+            color: #f8fafc;
+            font-size: 1.08rem;
+            margin: 22px 0 10px;
+            font-weight: 600;
+            border-left: 3px solid #fbbf24;
+            padding-left: 10px;
+        }
+        .tool-seo-guide p {
+            color: #cbd5e1;
+            font-size: 0.94rem;
+            margin: 0 0 12px;
+        }
+        .tool-seo-guide ul, .tool-seo-guide ol {
+            margin: 0 0 14px;
+            padding-left: 20px;
+            color: #cbd5e1;
+            font-size: 0.93rem;
+        }
+        .tool-seo-guide li { margin-bottom: 6px; }
+        .tool-seo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 12px;
+        }
+        .tool-seo-faq {
+            margin-top: 12px;
+            display: grid;
+            gap: 10px;
+        }
+        .tool-seo-faq-item {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 10px;
+            padding: 12px 15px;
+        }
+        .tool-seo-faq-item strong {
+            display: block;
+            color: #f8fafc;
+            font-size: 0.94rem;
+            margin-bottom: 4px;
+        }
+        .tool-seo-faq-item span {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+        .tool-seo-links {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.16);
+            font-size: 0.88rem;
+            color: #94a3b8;
+        }
+        .tool-seo-links a {
+            color: #fbbf24;
+            text-decoration: none;
+            margin-right: 14px;
+        }
+        .tool-seo-links a:hover { text-decoration: underline; }
+        @media print {
+            .tool-seo-guide { display: none !important; }
+        }
+        @media (max-width: 640px) {
+            .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
+            .tool-seo-guide h2 { font-size: 1.2rem; }
+        }
+    </style>
+
+    <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
+        <h2>Quick Cash Memo & Non-GST Retail Bill Maker</h2>
+        <p class="guide-sub">Generate clean, professional retail cash memos, itemized receipts, and UPI-enabled bills in seconds.</p>
+        <p>Small businesses, kirana stores, hardware shops, and service providers who are not registered under GST still need neat, itemized bills to hand to customers or send over WhatsApp. The Quick Cash Memo & Receipt Maker lets you enter shop details, customer name, bill number, and line items with quantity and rate. It automatically computes subtotals, discounts, advance paid, and balance due, and can even embed a scannable UPI QR code so customers can pay immediately.</p>
+        <div class="tool-seo-grid">
+            <div>
+                <h3>Who Can Use This Tool?</h3>
+                <ul>
+                <li>Kirana, general, and stationery stores issuing daily customer cash memos</li>
+                <li>Tailors, salons, and repair shops tracking advance payments and balance due</li>
+                <li>Home-based food, pickle, and boutique sellers sending digital receipts on WhatsApp</li>
+                <li>Freelancers and local contractors providing simple payment acknowledgments</li>
+                </ul>
+            </div>
+            <div>
+                <h3>How to Use (Step-by-Step)</h3>
+                <ol>
+                <li>Fill in your shop name, phone number, address, and optional UPI ID for QR payment.</li>
+                <li>Enter the customer name, bill number, and date.</li>
+                <li>Add each item with its description, quantity, and unit rate; apply any discount or advance amount.</li>
+                <li>Preview the receipt live and click Print, Download PNG, or Share on WhatsApp.</li>
+                </ol>
+            </div>
+        </div>
+        <h3>Frequently Asked Questions (FAQs)</h3>
+        <div class="tool-seo-faq">
+            <div class="tool-seo-faq-item"><strong>What is the difference between a Cash Memo and a GST Invoice?</strong><span>A Cash Memo is used by non-GST businesses for simple cash/UPI sales without tax breakup, whereas a GST Invoice includes GSTIN and CGST/SGST/IGST columns.</span></div>
+            <div class="tool-seo-faq-item"><strong>How does the UPI QR code work on the bill?</strong><span>When you enter your UPI ID, the tool generates a standard UPI payment QR code for the exact balance due so customers can scan and pay via any UPI app.</span></div>
+            <div class="tool-seo-faq-item"><strong>Are my customer bills stored on your server?</strong><span>No. All bill data stays in your browser session and is never uploaded to any external database.</span></div>
+            <div class="tool-seo-faq-item"><strong>Can I print this on a thermal or A4 printer?</strong><span>Yes, the print layout adapts cleanly to standard A4/A5 paper and can also be shared as a high-resolution PNG.</span></div>
+        </div>
+        <div class="tool-seo-links">
+            Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>
+        </div>
+    </section>
+
 </body>
 
 </html>

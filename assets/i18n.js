@@ -890,8 +890,8 @@ function setLanguage(lang) {
         localStorage.setItem("has_visited_before", "true");
     };
 
-    // Early AdSense script load if enabled
-    if (window.ENABLE_ADSENSE && window.ADSENSE_PUB_ID && window.ADSENSE_PUB_ID.includes("pub-")) {
+    // Early AdSense script load if enabled (skip if already present in static HTML)
+    if (window.ENABLE_ADSENSE && window.ADSENSE_PUB_ID && window.ADSENSE_PUB_ID.includes("pub-") && !document.querySelector('script[src*="adsbygoogle.js"]')) {
         const script = document.createElement("script");
         script.async = true;
         script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${window.ADSENSE_PUB_ID}`;

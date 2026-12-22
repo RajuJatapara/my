@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tools-hub-cache-v9';
+const CACHE_NAME = 'tools-hub-cache-v15';
 const ASSETS = [
     './',
     './index.html',
@@ -95,6 +95,20 @@ self.addEventListener('fetch', event => {
 
     const urlObj = new URL(event.request.url);
     const path = urlObj.pathname;
+
+    // Network-First for config.js so ad/feature flag changes take effect immediately
+    if (path.endsWith('/assets/config.js')) {
+        event.respondWith(
+            fetch(event.request, { cache: 'no-store' }).then(networkResponse => {
+                if (networkResponse && networkResponse.ok) {
+                    const copy = networkResponse.clone();
+                    caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+                }
+                return networkResponse;
+            }).catch(() => caches.match(event.request))
+        );
+        return;
+    }
     
     // List of static pages to map extensionless requests to .html in cache
     const staticPages = [

@@ -399,6 +399,9 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://rajutools.netlify.app/tripsheet">
+    <!-- Google AdSense Verification -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2104663140030820" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -452,7 +455,7 @@
             </div>
             <div class="grid-2">
                 <input type="text" id="in-driver" value="રમેશભાઈ ડ્રાઇવર" oninput="render()" placeholder="Driver Name">
-                <input type="tel" id="in-dphone" value="9876543210" oninput="render()" placeholder="Driver Mobile">
+                <input type="tel" id="in-dphone" value="" oninput="render()" placeholder="Enter Driver Mobile">
             </div>
 
             <div class="grp-label">3. Customer Details & Date</div>
@@ -540,7 +543,7 @@
             <div class="trip-canvas" id="trip-card">
                 <div class="trip-header">
                     <div class="trip-title" id="out-comp">શ્રીનાથજી ટૂર & ટ્રાવેલ્સ</div>
-                    <div class="trip-sub">ડ્રાઇવર & ટ્રાન્સપોર્ટ ભાડું ડ્યુટી સ્લિપ</div>
+                    <div class="trip-sub" id="lbl-trip-sub">Driver & Transport Trip Duty Slip</div>
                     <div class="trip-tag">TRIP DUTY SLIP</div>
                 </div>
 
@@ -549,41 +552,41 @@
                 </div>
 
                 <div class="trip-km-badge-row" id="out-km-badge-row">
-                    <div>શરૂઆત KM: <span id="out-startkm" style="color:#fbbf24">12,400</span></div>
-                    <div>અંતિમ KM: <span id="out-endkm" style="color:#fbbf24">12,630</span></div>
-                    <div>કુલ અંતર: <span id="out-totalkm" style="color:#38bdf8">230 KM</span></div>
+                    <div><span id="lbl-startkm">Start KM</span>: <span id="out-startkm" style="color:#fbbf24">12,400</span></div>
+                    <div><span id="lbl-endkm">End KM</span>: <span id="out-endkm" style="color:#fbbf24">12,630</span></div>
+                    <div><span id="lbl-totalkm">Total Distance</span>: <span id="out-totalkm" style="color:#38bdf8">230 KM</span></div>
                 </div>
 
                 <div class="trip-meta-grid">
-                    <div class="trip-meta-item">ગાડી નં: <span id="out-vno">GJ-03-AB-1234</span></div>
-                    <div class="trip-meta-item">ગાડી ટાઇપ: <span id="out-vtype">Swift Dzire</span></div>
-                    <div class="trip-meta-item">ડ્રાઇવર: <span id="out-driver">રમેશભાઈ</span></div>
-                    <div class="trip-meta-item">ગ્રાહક: <span id="out-cust">સંજયભાઈ</span></div>
-                    <div class="trip-meta-item">તારીખ: <span id="out-date">19/07/2026</span></div>
-                    <div class="trip-meta-item">ડ્રાઇવર ફોન: <span id="out-dphone">9876543210</span></div>
+                    <div class="trip-meta-item"><span id="lbl-vno">Vehicle No</span>: <span id="out-vno">GJ-03-AB-1234</span></div>
+                    <div class="trip-meta-item"><span id="lbl-vtype">Vehicle Type</span>: <span id="out-vtype">Swift Dzire</span></div>
+                    <div class="trip-meta-item"><span id="lbl-driver">Driver</span>: <span id="out-driver">રમેશભાઈ</span></div>
+                    <div class="trip-meta-item"><span id="lbl-cust">Customer</span>: <span id="out-cust">સંજયભાઈ</span></div>
+                    <div class="trip-meta-item"><span id="lbl-date">Date</span>: <span id="out-date">19/07/2026</span></div>
+                    <div class="trip-meta-item"><span id="lbl-dphone">Driver Phone</span>: <span id="out-dphone">-</span></div>
                 </div>
 
                 <table class="trip-table">
                     <thead>
                         <tr>
-                            <th>રૂટ / ટ્રિપ વિગત (Route & Purpose)</th>
-                            <th>વિગત</th>
-                            <th>ભાડું રકમ (₹)</th>
+                            <th id="lbl-th-route">Route & Purpose</th>
+                            <th id="lbl-th-detail">Details</th>
+                            <th id="lbl-th-amt">Fare Amount (₹)</th>
                         </tr>
                     </thead>
                     <tbody id="out-table-body"></tbody>
                 </table>
 
                 <div class="trip-net-box">
-                    <div>ચૂકવવાપાત્ર ચોખ્ખું ભાડું (Net Payable Fare):</div>
+                    <div id="lbl-net-fare">Net Payable Fare:</div>
                     <div id="out-net-fare">₹0</div>
                 </div>
 
                 <div class="trip-stamp-row">
-                    <div class="trip-stamp">PAID / ભાડું જમા</div>
+                    <div class="trip-stamp" id="lbl-paid-stamp">PAID</div>
                     <div style="text-align:right">
-                        <div style="font-size:11px; font-weight:800; color:#0f172a">ડ્રાઇવર / માલિક સહી</div>
-                        <div style="font-size:9px; color:#64748b">Driver Signature</div>
+                        <div style="font-size:11px; font-weight:800; color:#0f172a" id="lbl-sign-title">Driver / Owner Signature</div>
+                        <div style="font-size:9px; color:#64748b">Authorized Signature</div>
                     </div>
                 </div>
             </div>
@@ -654,7 +657,7 @@
                 _('in-vno').value = "GJ-03-AB-1234";
                 _('in-vtype').value = "Swift Dzire (AC)";
                 _('in-driver').value = "રમેશભાઈ ડ્રાઇવર";
-                _('in-dphone').value = "9876543210";
+                _('in-dphone').value = "";
                 _('in-cust').value = "સંજયભાઈ પટેલ";
                 _('in-startkm').value = "12400";
                 _('in-endkm').value = "12630";
@@ -782,6 +785,31 @@
         }
 
 function render() {
+            const lang = (typeof getSavedLanguage === 'function' ? getSavedLanguage() : localStorage.getItem('rcs_lang')) || 'en';
+            const lblMap = {
+                en: { sub: 'Driver & Transport Trip Duty Slip', start: 'Start KM', end: 'End KM', total: 'Total Distance', vno: 'Vehicle No', vtype: 'Vehicle Type', drv: 'Driver', cust: 'Customer', date: 'Date', dphone: 'Driver Phone', rth: 'Route & Purpose', dth: 'Details', ath: 'Fare Amount (₹)', net: 'Net Payable Fare:', stamp: 'PAID', sign: 'Driver / Owner Signature' },
+                gu: { sub: 'ડ્રાઇવર & ટ્રાન્સપોર્ટ ભાડું ડ્યુટી સ્લિપ', start: 'શરૂઆત KM', end: 'અંતિમ KM', total: 'કુલ અંતર', vno: 'ગાડી નં', vtype: 'ગાડી ટાઇપ', drv: 'ડ્રાઇવર', cust: 'ગ્રાહક', date: 'તારીખ', dphone: 'ડ્રાઇવર ફોન', rth: 'રૂટ / ટ્રિપ વિગત', dth: 'વિગત', ath: 'ભાડું રકમ (₹)', net: 'ચૂકવવાપાત્ર ચોખ્ખું ભાડું:', stamp: 'PAID / ભાડું જમા', sign: 'ડ્રાઇવર / માલિક સહી' },
+                hi: { sub: 'ड्राइवर और ट्रांसपोर्ट किराया ड्यूटी स्लिप', start: 'प्रारंभिक KM', end: 'अंतिम KM', total: 'कुल दूरी', vno: 'वाहन नंबर', vtype: 'वाहन प्रकार', drv: 'ड्राइवर', cust: 'ग्राहक', date: 'तारीख', dphone: 'ड्राइवर फोन', rth: 'रूट / ट्रिप विवरण', dth: 'विवरण', ath: 'किराया राशि (₹)', net: 'कुल देय किराया:', stamp: 'PAID / किराया जमा', sign: 'ड्राइवर / मालिक हस्ताक्षर' }
+            }[lang] || {};
+            if (lblMap.sub) {
+                _('lbl-trip-sub').innerText = lblMap.sub;
+                _('lbl-startkm').innerText = lblMap.start;
+                _('lbl-endkm').innerText = lblMap.end;
+                _('lbl-totalkm').innerText = lblMap.total;
+                _('lbl-vno').innerText = lblMap.vno;
+                _('lbl-vtype').innerText = lblMap.vtype;
+                _('lbl-driver').innerText = lblMap.drv;
+                _('lbl-cust').innerText = lblMap.cust;
+                _('lbl-date').innerText = lblMap.date;
+                _('lbl-dphone').innerText = lblMap.dphone;
+                _('lbl-th-route').innerText = lblMap.rth;
+                _('lbl-th-detail').innerText = lblMap.dth;
+                _('lbl-th-amt').innerText = lblMap.ath;
+                _('lbl-net-fare').innerText = lblMap.net;
+                _('lbl-paid-stamp').innerText = lblMap.stamp;
+                _('lbl-sign-title').innerText = lblMap.sign;
+            }
+
             _('out-comp').innerText = _('in-comp').value.trim() || 'YOUR TRAVEL NAME';
             _('out-purpose').innerText = _('in-purpose').value.trim() || 'Trip Details';
             _('out-vno').innerText = _('in-vno').value.trim() || 'GJ-00-XX-0000';
@@ -894,6 +922,137 @@ function render() {
             });
         }
     </script>
+
+    <style id="tool-seo-guide-styles">
+        .tool-seo-guide {
+            max-width: 1160px;
+            margin: 40px auto 30px;
+            padding: 28px 24px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(251, 191, 36, 0.18);
+            border-radius: 16px;
+            color: #e2e8f0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            box-sizing: border-box;
+        }
+        .tool-seo-guide * { box-sizing: border-box; }
+        .tool-seo-guide h2 {
+            color: #fbbf24;
+            font-size: 1.45rem;
+            margin: 0 0 8px;
+            font-weight: 700;
+        }
+        .tool-seo-guide .guide-sub {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin: 0 0 20px;
+        }
+        .tool-seo-guide h3 {
+            color: #f8fafc;
+            font-size: 1.08rem;
+            margin: 22px 0 10px;
+            font-weight: 600;
+            border-left: 3px solid #fbbf24;
+            padding-left: 10px;
+        }
+        .tool-seo-guide p {
+            color: #cbd5e1;
+            font-size: 0.94rem;
+            margin: 0 0 12px;
+        }
+        .tool-seo-guide ul, .tool-seo-guide ol {
+            margin: 0 0 14px;
+            padding-left: 20px;
+            color: #cbd5e1;
+            font-size: 0.93rem;
+        }
+        .tool-seo-guide li { margin-bottom: 6px; }
+        .tool-seo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 12px;
+        }
+        .tool-seo-faq {
+            margin-top: 12px;
+            display: grid;
+            gap: 10px;
+        }
+        .tool-seo-faq-item {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 10px;
+            padding: 12px 15px;
+        }
+        .tool-seo-faq-item strong {
+            display: block;
+            color: #f8fafc;
+            font-size: 0.94rem;
+            margin-bottom: 4px;
+        }
+        .tool-seo-faq-item span {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+        .tool-seo-links {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.16);
+            font-size: 0.88rem;
+            color: #94a3b8;
+        }
+        .tool-seo-links a {
+            color: #fbbf24;
+            text-decoration: none;
+            margin-right: 14px;
+        }
+        .tool-seo-links a:hover { text-decoration: underline; }
+        @media print {
+            .tool-seo-guide { display: none !important; }
+        }
+        @media (max-width: 640px) {
+            .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
+            .tool-seo-guide h2 { font-size: 1.2rem; }
+        }
+    </style>
+
+    <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
+        <h2>Transport & Vehicle Trip Sheet (Bhada Parchi) Maker</h2>
+        <p class="guide-sub">Record vehicle number, driver details, route, freight charges, diesel/toll expenses, and net trip balance.</p>
+        <p>Truck owners, tempo operators, tractor-trolley contractors, and travel agencies need an accurate record of every trip's freight (Bhada), advance received, diesel/toll expenses, and remaining balance. The Transport & Vehicle Trip Sheet Maker replaces messy pocket diaries with a structured digital Bhada Parchi you can print or send to the party on WhatsApp.</p>
+        <div class="tool-seo-grid">
+            <div>
+                <h3>Who Can Use This Tool?</h3>
+                <ul>
+                <li>Goods transport, tempo, pickup, and truck owners</li>
+                <li>Travel agencies and cab operators calculating per-km or per-day trip bills</li>
+                <li>Agricultural tractor and harvester operators billing farmers</li>
+                <li>Logistics brokers tracking driver advances and trip expenses</li>
+                </ul>
+            </div>
+            <div>
+                <h3>How to Use (Step-by-Step)</h3>
+                <ol>
+                <li>Enter your transport company name, vehicle registration number, and driver name.</li>
+                <li>Fill in the loading/from location, unloading/to location, date, and party name.</li>
+                <li>Enter freight amount, extra charges (waiting/unloading), diesel/toll expenses, and advance received.</li>
+                <li>Check the auto-calculated net balance and download PNG or print the trip sheet.</li>
+                </ol>
+            </div>
+        </div>
+        <h3>Frequently Asked Questions (FAQs)</h3>
+        <div class="tool-seo-faq">
+            <div class="tool-seo-faq-item"><strong>Does it calculate net balance after advance and expenses?</strong><span>Yes, it automatically adds freight and extra charges, and subtracts advance/expenses to show the exact balance due.</span></div>
+            <div class="tool-seo-faq-item"><strong>Can I use this for passenger cab/taxi billing?</strong><span>Yes, simply enter pickup/drop locations, total kilometers or days, and driver allowance.</span></div>
+            <div class="tool-seo-faq-item"><strong>Can I share the Bhada Parchi directly with the party?</strong><span>Yes, click Download PNG and send it over WhatsApp immediately after unloading.</span></div>
+            <div class="tool-seo-faq-item"><strong>Are trip records uploaded anywhere?</strong><span>No, all trip details remain private in your browser.</span></div>
+        </div>
+        <div class="tool-seo-links">
+            Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>
+        </div>
+    </section>
+
 </body>
 
 </html>

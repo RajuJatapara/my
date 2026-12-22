@@ -780,6 +780,9 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://rajutools.netlify.app/vcard">
+    <!-- Google AdSense Verification -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2104663140030820" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -843,7 +846,7 @@
                 <textarea id="in-bio" rows="2" oninput="render()" placeholder="Short bio description...">Building high-performance mobile apps, digital vCards, GST invoices, and brand posters.</textarea>
 
                 <div class="grp-label">UPI Payment PhonePe / GPay Number or VPA</div>
-                <input type="text" id="in-upi" value="9876543210@paytm" oninput="render()" placeholder="UPI ID (e.g. 9876543210@paytm)">
+                <input type="text" id="in-upi" value="sample@upi" oninput="render()" placeholder="UPI ID (e.g. yourname@upi)">
             </div>
 
             <!-- TAB 2: SOCIAL & MEDIA LINKS (WITH CHECKBOXES & CUSTOM EXTRA LINKS) -->
@@ -851,13 +854,13 @@
                 <div class="grp-label"><i class="fas fa-phone"></i> Phone Call Number</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-phone" checked onchange="render()">
-                    <input type="tel" id="v-phone" value="+91 98765 43210" oninput="render()" placeholder="Call Number">
+                    <input type="tel" id="v-phone" value="" oninput="render()" placeholder="Enter Call Number">
                 </div>
 
                 <div class="grp-label"><i class="fab fa-whatsapp" style="color:#25d366"></i> WhatsApp Chat Number</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-wa" checked onchange="render()">
-                    <input type="tel" id="v-wa" value="9876543210" oninput="render()" placeholder="WhatsApp Number">
+                    <input type="tel" id="v-wa" value="" oninput="render()" placeholder="Enter WhatsApp Number">
                 </div>
 
                 <div class="grp-label"><i class="fas fa-envelope"></i> Email Address</div>
@@ -869,7 +872,7 @@
                 <div class="grp-label"><i class="fas fa-location-dot" style="color:#f87171"></i> Google Maps Address Link</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-map" checked onchange="render()">
-                    <input type="url" id="v-map" value="https://maps.google.com" oninput="render()" placeholder="Google Map Link">
+                    <input type="url" id="v-map" value="" oninput="render()" placeholder="Google Map Link (Optional)">
                 </div>
 
                 <div class="grp-label"><i class="fas fa-globe"></i> Website URL</div>
@@ -881,19 +884,19 @@
                 <div class="grp-label"><i class="fab fa-instagram" style="color:#e1306c"></i> Instagram Profile URL</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-insta" checked onchange="render()">
-                    <input type="url" id="v-insta" value="https://instagram.com" oninput="render()" placeholder="Instagram Link">
+                    <input type="url" id="v-insta" value="" oninput="render()" placeholder="Instagram Profile Link (Optional)">
                 </div>
 
                 <div class="grp-label"><i class="fab fa-facebook" style="color:#1877f2"></i> Facebook Page URL</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-fb" checked onchange="render()">
-                    <input type="url" id="v-fb" value="https://facebook.com" oninput="render()" placeholder="Facebook Link">
+                    <input type="url" id="v-fb" value="" oninput="render()" placeholder="Facebook Profile Link (Optional)">
                 </div>
 
                 <div class="grp-label"><i class="fab fa-linkedin" style="color:#0a66c2"></i> LinkedIn Profile URL</div>
                 <div class="link-input-row">
                     <input type="checkbox" id="k-li" checked onchange="render()">
-                    <input type="url" id="v-li" value="https://linkedin.com" oninput="render()" placeholder="LinkedIn Link">
+                    <input type="url" id="v-li" value="" oninput="render()" placeholder="LinkedIn Profile Link (Optional)">
                 </div>
 
                 <!-- DYNAMIC CUSTOM EXTRA LINKS BUILDER -->
@@ -1066,9 +1069,7 @@
             theme: 't-cyber-neon',
             font: "'Poppins', sans-serif",
             avatarUrl: '',
-            customLinks: [
-                { title: 'YouTube Portfolio', url: 'https://youtube.com' }
-            ]
+            customLinks: []
         };
 
         const _ = id => document.getElementById(id);
@@ -1382,6 +1383,137 @@ END:VCARD`;
 </head>
 <body>
     ${frameHtml}
+
+    <style id="tool-seo-guide-styles">
+        .tool-seo-guide {
+            max-width: 1160px;
+            margin: 40px auto 30px;
+            padding: 28px 24px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(251, 191, 36, 0.18);
+            border-radius: 16px;
+            color: #e2e8f0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            box-sizing: border-box;
+        }
+        .tool-seo-guide * { box-sizing: border-box; }
+        .tool-seo-guide h2 {
+            color: #fbbf24;
+            font-size: 1.45rem;
+            margin: 0 0 8px;
+            font-weight: 700;
+        }
+        .tool-seo-guide .guide-sub {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin: 0 0 20px;
+        }
+        .tool-seo-guide h3 {
+            color: #f8fafc;
+            font-size: 1.08rem;
+            margin: 22px 0 10px;
+            font-weight: 600;
+            border-left: 3px solid #fbbf24;
+            padding-left: 10px;
+        }
+        .tool-seo-guide p {
+            color: #cbd5e1;
+            font-size: 0.94rem;
+            margin: 0 0 12px;
+        }
+        .tool-seo-guide ul, .tool-seo-guide ol {
+            margin: 0 0 14px;
+            padding-left: 20px;
+            color: #cbd5e1;
+            font-size: 0.93rem;
+        }
+        .tool-seo-guide li { margin-bottom: 6px; }
+        .tool-seo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 12px;
+        }
+        .tool-seo-faq {
+            margin-top: 12px;
+            display: grid;
+            gap: 10px;
+        }
+        .tool-seo-faq-item {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 10px;
+            padding: 12px 15px;
+        }
+        .tool-seo-faq-item strong {
+            display: block;
+            color: #f8fafc;
+            font-size: 0.94rem;
+            margin-bottom: 4px;
+        }
+        .tool-seo-faq-item span {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+        .tool-seo-links {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.16);
+            font-size: 0.88rem;
+            color: #94a3b8;
+        }
+        .tool-seo-links a {
+            color: #fbbf24;
+            text-decoration: none;
+            margin-right: 14px;
+        }
+        .tool-seo-links a:hover { text-decoration: underline; }
+        @media print {
+            .tool-seo-guide { display: none !important; }
+        }
+        @media (max-width: 640px) {
+            .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
+            .tool-seo-guide h2 { font-size: 1.2rem; }
+        }
+    </style>
+
+    <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
+        <h2>Digital Business Visiting Card (vCard) Maker</h2>
+        <p class="guide-sub">Design modern digital visiting cards with photo, logo, QR code, and contact details for instant WhatsApp sharing.</p>
+        <p>Paper visiting cards often get lost or thrown away, whereas a digital visiting card stays right inside your client's phone. The Digital Business Visiting Card Maker lets you craft a sleek, high-contrast business card with your name, designation, company name, phone, WhatsApp, email, address, and a QR code—ready to share on WhatsApp or print.</p>
+        <div class="tool-seo-grid">
+            <div>
+                <h3>Who Can Use This Tool?</h3>
+                <ul>
+                <li>Business owners, shopkeepers, and wholesale traders</li>
+                <li>Real estate agents, insurance advisors, and financial consultants</li>
+                <li>Freelancers, photographers, electricians, and service professionals</li>
+                <li>Doctors, advocates, teachers, and startup founders</li>
+                </ul>
+            </div>
+            <div>
+                <h3>How to Use (Step-by-Step)</h3>
+                <ol>
+                <li>Enter your full name, job title/role, and business name.</li>
+                <li>Add your phone number, WhatsApp, email, website, and office/shop address.</li>
+                <li>Upload your profile photo or company logo and choose a dark, gold, or light card theme.</li>
+                <li>Download your Digital Visiting Card PNG and share it with new contacts on WhatsApp.</li>
+                </ol>
+            </div>
+        </div>
+        <h3>Frequently Asked Questions (FAQs)</h3>
+        <div class="tool-seo-faq">
+            <div class="tool-seo-faq-item"><strong>Can I print this digital visiting card at a print shop?</strong><span>Yes, the high-resolution PNG export can be used as a reference or printed on standard 3.5 x 2 inch card stock.</span></div>
+            <div class="tool-seo-faq-item"><strong>What does the QR code on the card do?</strong><span>It can encode your contact/WhatsApp or website link so anyone scanning it can reach you quickly.</span></div>
+            <div class="tool-seo-faq-item"><strong>Can I update my phone number or address later?</strong><span>Yes, just open the tool, update your details, and download a fresh card in seconds.</span></div>
+            <div class="tool-seo-faq-item"><strong>Is any signup required?</strong><span>No, you can design and download your visiting card immediately without logging in.</span></div>
+        </div>
+        <div class="tool-seo-links">
+            Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>
+        </div>
+    </section>
+
 </body>
 </html>`;
 
