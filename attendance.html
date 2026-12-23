@@ -14,8 +14,10 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- html2canvas for Image sharing -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -1069,7 +1071,7 @@ Hetvi Mehta</textarea>
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1145,12 +1147,13 @@ Hetvi Mehta</textarea>
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Student & Staff Monthly Attendance Register Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Student & Staff Monthly Attendance Register Maker</h1>
         <p class="guide-sub">Track daily present, absent, and half-day records for coaching batches, schools, and small business staff with printable PDF/PNG sheets.</p>
         <p>Managing paper attendance registers often leads to calculation errors at the end of the month when computing salaries or checking student regularity. The Monthly Attendance Register tool provides a structured, digital-first register where you can mark Present (P), Absent (A), Half-Day (H), or Holiday (L) for every student or employee across 31 days. Total present days and attendance percentages are calculated automatically, and you can print or export the completed sheet for records.</p>
         <div class="tool-seo-grid">
@@ -1179,6 +1182,67 @@ Hetvi Mehta</textarea>
             <div class="tool-seo-faq-item"><strong>Can I save the attendance sheet for next month?</strong><span>Your entries are stored in your browser's local storage so you do not lose data on refresh, and you can export a copy at month-end.</span></div>
             <div class="tool-seo-faq-item"><strong>Does it work on mobile phones?</strong><span>Yes, the register table is responsive and works smoothly on Android phones, tablets, and desktop browsers.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I print a blank attendance sheet?</strong><span>Yes, simply add the names and print the sheet if you prefer marking attendance manually with a pen.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>વિદ્યાર્થી અને સ્ટાફ માસિક હાજરી રજિસ્ટર મેકર</h2>
+            <p class="guide-sub">કોચિંગ બેચ, શાળા અને સ્ટાફની દૈનિક હાજરી (P/A/H/L) નોંધીને પ્રિન્ટ-રેડી માસિક પત્રક બનાવો.</p>
+            <p>કાગળના હાજરી રજિસ્ટરમાં મહિનાના અંતે કુલ હાજરી અને ગેરહાજરી ગણવામાં ભૂલો થાય છે. આ ડિજિટલ હાજરી રજિસ્ટરમાં ૩૧ દિવસ માટે Present (P), Absent (A), Half-Day (H) અને Holiday (L) માર્ક કરતા જ કુલ હાજરી આપમેળે ગણાય છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>વિદ્યાર્થીઓની બેચ મુજબ હાજરી રાખતા કોચિંગ ક્લાસીસ</li>
+                    <li>દુકાન, ઓફિસ અને નાના કારખાનાના સ્ટાફ માટે</li>
+                    <li>દૈનિક મજૂરોની હાજરી નોંધતા કોન્ટ્રાક્ટર્સ</li>
+                    <li>હોસ્ટેલ અને તાલીમ કેન્દ્રો</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>મહિનો, વર્ષ અને સંસ્થા અથવા બિઝનેસનું નામ પસંદ કરો.</li>
+                    <li>વિદ્યાર્થીઓ કે કર્મચારીઓના નામ અને રોલ નંબર ઉમેરો.</li>
+                    <li>તારીખના ખાના પર ક્લિક કરીને P, A, H અથવા L માર્ક કરો.</li>
+                    <li>આપમેળે ગણાયેલ કુલ હાજરી તપાસીને Print અથવા Download PNG કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>કુલ હાજરી કેવી રીતે ગણાય છે?</strong><span>Present (P) ને ૧ પૂરો દિવસ અને Half-Day (H) ને ૦.૫ દિવસ ગણીને કુલ હાજરી નક્કી થાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું આ મોબાઈલ પર પણ વાપરી શકાય?</strong><span>હા, ટેબલ મોબાઈલ અને ડેસ્કટોપ બંને પર સરળતાથી ચાલે છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>छात्र और स्टाफ मासिक उपस्थिति रजिस्टर मेकर</h2>
+            <p class="guide-sub">कोचिंग बैच, स्कूल और स्टाफ की दैनिक उपस्थिति (P/A/H/L) दर्ज करके प्रिंटेबल मासिक शीट बनाएं।</p>
+            <p>कागज के रजिस्टर में महीने के अंत में कुल उपस्थिति और अनुपस्थिति गिनने में गलती होने की संभावना रहती है। इस डिजिटल उपस्थिति रजिस्टर में 31 दिनों के लिए P, A, H और L मार्क करने पर कुल उपस्थिति अपने आप गणना हो जाती है।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>बैच-वार उपस्थिति रखने वाले ट्यूशन और कोचिंग सेंटर</li>
+                    <li>दुकान, ऑफिस और छोटे कारखानों के स्टाफ रिकॉर्ड के लिए</li>
+                    <li>दैनिक श्रमिकों की हाजिरी रखने वाले ठेकेदार</li>
+                    <li>हॉस्टल और ट्रेनिंग संस्थान</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>महीना, वर्ष और संस्थान या व्यवसाय का नाम चुनें।</li>
+                    <li>छात्रों या कर्मचारियों के नाम और रोल नंबर जोड़ें।</li>
+                    <li>तारीख के बॉक्स पर क्लिक करके P, A, H या L मार्क करें।</li>
+                    <li>कुल उपस्थिति देखकर Print या Download PNG पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>कुल उपस्थिति दिनों की गणना कैसे होती है?</strong><span>Present (P) को 1 पूरा दिन और Half-Day (H) को 0.5 दिन मानकर कुल उपस्थिति निकलती है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या यह मोबाइल फोन पर भी काम करता है?</strong><span>हां, यह मोबाइल, टैबलेट और डेस्कटॉप सभी स्क्रीन पर आसानी से चलता है।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

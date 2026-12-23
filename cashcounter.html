@@ -12,8 +12,10 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- html2canvas for Image sharing -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -992,7 +994,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1068,12 +1070,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Indian Currency Cash Counter & Daily Tally Sheet</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Indian Currency Cash Counter & Daily Tally Sheet</h1>
         <p class="guide-sub">Count INR currency notes and coins accurately, calculate total cash in drawer, and generate a daily closing tally slip.</p>
         <p>Counting cash at the end of a busy shop day or before depositing money at the bank is prone to human error when done manually. The Indian Currency Cash Counter lets you enter the count of ₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2, and ₹1 notes and coins. It instantly multiplies each denomination, shows the grand total in numbers and words, and compares it with your expected register balance.</p>
         <div class="tool-seo-grid">
@@ -1102,6 +1105,67 @@
             <div class="tool-seo-faq-item"><strong>Does it show the total amount in words?</strong><span>Yes, the tool formats the total using the Indian numbering system (Lakhs and Crores) and displays it clearly.</span></div>
             <div class="tool-seo-faq-item"><strong>Is my cash count saved anywhere online?</strong><span>No, all calculations happen strictly inside your browser and are never transmitted over the internet.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I reset all counts with one click?</strong><span>Yes, there is a quick Reset button to clear all fields for the next shift or day.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>ભારતીય ચલણી નોટ કેશ કાઉન્ટર અને દૈનિક ટેલી શીટ</h2>
+            <p class="guide-sub">₹500 થી ₹1 સુધીની નોટો અને સિક્કાઓની ચોક્કસ ગણતરી કરીને દૈનિક ગલ્લા બંધ કરવાની સ્લિપ બનાવો.</p>
+            <p>દિવસના અંતે દુકાનનો ગલ્લો બંધ કરતી વખતે કે બેંકમાં પૈસા ભરતા પહેલા હાથથી નોટો ગણવામાં ભૂલ થવાની શક્યતા રહે છે. આ કેશ કાઉન્ટરમાં દરેક નોટની સંખ્યા લખતા જ કુલ રકમ અંકો અને શબ્દોમાં તરત ગણાઈ જાય છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>દૈનિક ગલ્લો મેળવતા દુકાનદારો અને કેશિયર</li>
+                    <li>બેંકમાં કેશ ડિપોઝિટ સ્લિપ ભરનારા વેપારીઓ</li>
+                    <li>પેટ્રોલ પંપ, મેડિકલ સ્ટોર અને રેસ્ટોરન્ટ</li>
+                    <li>મંડળો અને ટ્રસ્ટના હિસાબ રાખનારા કાર્યકરો</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2 અને ₹1 ની નોટ/સિક્કાની સંખ્યા દાખલ કરો.</li>
+                    <li>દરેક નોટની કુલ રકમ અને ગ્રાન્ડ ટોટલ તપાસો.</li>
+                    <li>જરૂર હોય તો ઓપનિંગ/અપેક્ષિત બેલેન્સ સાથે સરખાવો.</li>
+                    <li>હિસાબ ફાઈલ માટે Print અથવા Download PNG પર ક્લિક કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>કઈ ભારતીય નોટો અને સિક્કા આમાં ગણી શકાય?</strong><span>₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2 અને ₹1 બધા ચલણ સામેલ છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું મારી કેશ ગણતરી ઓનલાઇન સેવ થાય છે?</strong><span>ના, બધી ગણતરી ફક્ત તમારા બ્રાઉઝરમાં જ થાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>भारतीय करेंसी कैश काउंटर और दैनिक टैली शीट</h2>
+            <p class="guide-sub">₹500 से ₹1 तक के नोटों और सिक्कों की सटीक गिनती करके दैनिक कैश क्लोजिंग स्लिप बनाएं।</p>
+            <p>दुकान बंद करते समय या बैंक में नकदी जमा करने से पहले हाथ से नोट गिनने में गलती हो सकती है। इस कैश काउंटर में प्रत्येक नोट की संख्या डालने पर कुल राशि अंकों और शब्दों में तुरंत निकल आती है।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>दैनिक गल्ला मिलाने वाले दुकानदार और कैशियर</li>
+                    <li>बैंक में कैश जमा करने वाले व्यापारी</li>
+                    <li>पेट्रोल पंप, मेडिकल स्टोर और रेस्टोरेंट</li>
+                    <li>इवेंट या ट्रस्ट कलेक्शन गिनने वाले सदस्य</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2 और ₹1 के नोटों/सिक्कों की संख्या भरें।</li>
+                    <li>प्रत्येक वर्ग का जोड़ और कुल राशि देखें।</li>
+                    <li>चाहें तो अपेक्षित बैलेंस से मिलान करें।</li>
+                    <li>रिकॉर्ड के लिए Print या Download PNG पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>कौन से भारतीय नोट इसमें सपोर्टेड हैं?</strong><span>₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2 और ₹1 सभी सक्रिय नोट व सिक्के सपोर्टेड हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या मेरी नकदी की जानकारी ऑनलाइन सेव होती है?</strong><span>नहीं, सभी गणना आपके डिवाइस के ब्राउज़र में ही होती है।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

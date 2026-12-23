@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -554,7 +556,7 @@
     <div id="print-salary-container"></div>
 
     <!-- HTML2CANVAS SCRIPT -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
 
     <script>
         let dailyWorkRows = [
@@ -834,7 +836,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -910,12 +912,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Employee Salary Slip & Payslip Generator</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Employee Salary Slip & Payslip Generator</h1>
         <p class="guide-sub">Create monthly payslips with basic salary, allowances, overtime, PF/advance deductions, and net payable pay.</p>
         <p>Small businesses, shops, clinics, and startups need to issue clear monthly salary slips to staff for transparency, loan applications, and accounting records. The Employee Salary Slip Generator calculates gross earnings, subtracts advances or PF/ESI deductions, and formats a clean, official payslip with net pay in numbers and words.</p>
         <div class="tool-seo-grid">
@@ -944,6 +947,67 @@
             <div class="tool-seo-faq-item"><strong>Can I include staff advance loan deductions?</strong><span>Yes, you can add 'Advance / Loan Deduction' under the deductions column so the slip clearly shows why an amount was deducted.</span></div>
             <div class="tool-seo-faq-item"><strong>Is this payslip valid for employee records?</strong><span>It includes company details, employee details, earnings/deductions breakup, and authorized signature space for internal payroll documentation.</span></div>
             <div class="tool-seo-faq-item"><strong>Is any payroll data stored on external servers?</strong><span>No, all salary figures stay strictly on your local device.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>કર્મચારી સેલેરી સ્લિપ (પગાર પત્રક) જનરેટર</h2>
+            <p class="guide-sub">બેઝિક પગાર, ભથ્થાં, ઓવરટાઈમ, ઉપાડ (Advance) બાદબાકી અને નેટ પગાર સાથે માસિક સેલેરી સ્લિપ બનાવો.</p>
+            <p>નાના ઉદ્યોગો, દુકાનો, ક્લિનિક અને ઓફિસોમાં સ્ટાફને દર મહિને પારદર્શક પગાર સ્લિપ આપવી જરૂરી હોય છે. આ ટૂલ કુલ કમાણીમાંથી ઉપાડ કે PF બાદ કરીને ચોખ્ખો ચૂકવવાપાત્ર પગાર આપમેળે ગણે છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>દુકાનદારો, નાની કંપનીઓ અને ઓફિસ સંચાલકો</li>
+                    <li>કારખાના, વર્કશોપ અને કોન્ટ્રાક્ટર્સ</li>
+                    <li>શાળાઓ અને કોચિંગ ક્લાસીસ</li>
+                    <li>એકાઉન્ટન્ટ્સ અને HR</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>કંપનીનું નામ, સરનામું અને પગારનો મહિનો-વર્ષ દાખલ કરો.</li>
+                    <li>કર્મચારીનું નામ, હોદ્દો, હાજર દિવસો અને પેમેન્ટ મોડ લખો.</li>
+                    <li>બેઝિક પગાર, બોનસ/ઓવરટાઈમ અને ઉપાડ/PF કપાત ભરો.</li>
+                    <li>ચોખ્ખો પગાર ચકાસીને Print અથવા Download PNG કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું આમાં સ્ટાફનો ઉપાડ (Advance) બાદ થઈ શકે છે?</strong><span>હા, Deductions માં Advance/Loan લખીને તમે તે રકમ સીધી બાદ કરી શકો છો.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું નેટ પગાર આપમેળે ગણાય છે?</strong><span>હા, કુલ કમાણીમાંથી કુલ કપાત બાદ થઈને નેટ પગાર તરત અપડેટ થાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>कर्मचारी सैलरी स्लिप (पे-स्लिप) जनरेटर</h2>
+            <p class="guide-sub">बेसिक सैलरी, भत्ते, ओवरटाइम, एडवांस कटौती और नेट पे के साथ मासिक सैलरी स्लिप बनाएं।</p>
+            <p>छोटे व्यवसायों, दुकानों, क्लीनिक और कार्यालयों में स्टाफ को हर महीने स्पष्ट वेतन पर्ची देना पारदर्शिता के लिए जरूरी है। यह टूल कुल आय में से एडवांस या PF कटौती घटाकर शुद्ध देय वेतन अपने आप निकालता है।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>छोटे व्यवसाय, दुकानदार और ऑफिस संचालक</li>
+                    <li>फैक्ट्री, वर्कशॉप और ठेकेदार</li>
+                    <li>स्कूल और कोचिंग संस्थान</li>
+                    <li>अकाउंटेंट्स और HR टीम</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>कंपनी का नाम, पता और वेतन का महीना व वर्ष दर्ज करें।</li>
+                    <li>कर्मचारी का नाम, पद, कार्य दिवस और भुगतान माध्यम भरें।</li>
+                    <li>बेसिक सैलरी, भत्ते/ओवरटाइम और एडवांस/PF कटौती लिखें।</li>
+                    <li>शुद्ध वेतन जांचकर Print या Download PNG पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या इसमें स्टाफ का एडवांस (उधार) घटाया जा सकता है?</strong><span>हां, कटौती (Deductions) सेक्शन में एडवांस राशि जोड़कर आप कुल वेतन से घटा सकते हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या शुद्ध वेतन अपने आप गणना होता है?</strong><span>हां, कुल आय में से कुल कटौती घटकर नेट सैलरी तुरंत अपडेट होती है।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

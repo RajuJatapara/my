@@ -14,8 +14,10 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- html2canvas Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js\" defer></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -2742,7 +2744,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -2818,12 +2820,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>12-in-1 Indian Business & Rural Calculator Hub</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>12-in-1 Indian Business & Rural Calculator Hub</h1>
         <p class="guide-sub">Calculate village interest (Vyaj), GST, Loan EMI, profit margin, milk fat rate, land area (Vigha/Acre), and daily wages in one place.</p>
         <p>Indian business owners, farmers, and dairy operators often need specialized calculations that standard phone calculators do not support directly—such as monthly village interest (Takka/Rupee per hundred), Gujarat/India land unit conversions (Vigha, Guntha, Acre, Hectare), dairy milk fat & SNF pricing, and wholesale profit margins. This 12-in-1 Business Calculator Hub brings all essential daily calculators together with a printable calculation slip (Parchi) option.</p>
         <div class="tool-seo-grid">
@@ -2852,6 +2855,69 @@
             <div class="tool-seo-faq-item"><strong>Does the GST calculator support both adding and removing GST?</strong><span>Yes, you can calculate GST-exclusive (add 5%, 12%, 18%, 28% GST) as well as GST-inclusive reverse calculations.</span></div>
             <div class="tool-seo-faq-item"><strong>Which land units are supported in the Land Converter?</strong><span>It supports Square Feet, Square Meter, Vigha, Guntha, Acre, and Hectare for quick comparison.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I share the calculation result on WhatsApp?</strong><span>Yes, click Download PNG to save the clean calculation slip and send it directly to customers or partners.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>૧૨-ઇન-૧ ભારતીય બિઝનેસ અને ગ્રામીણ કેલ્ક્યુલેટર હબ</h2>
+            <p class="guide-sub">ગામડાનું વ્યાજ, GST, લોન EMI, નફાનો ગાળો, દૂધ ફેટ ભાવ, જમીન (વીઘા/એકર) અને દૈનિક મજૂરી એક જ જગ્યાએ ગણો.</p>
+            <p>ભારતીય વેપારીઓ, ખેડૂતો અને ડેરી સંચાલકોને રોજબરોજ એવી ગણતરીઓની જરૂર પડે છે જે સાદા કેલ્ક્યુલેટરમાં સીધી થતી નથી — જેમ કે તારીખ મુજબ ટકાનું વ્યાજ, વીઘા-ગુંઠા-એકરનું રૂપાંતર, દૂધ ફેટ ભાવ અને GST ઉમેરવું કે બાદ કરવું. આ ૧૨-ઇન-૧ હબમાં બધી ગણતરી સ્લિપ (પર્ચી) સાથે મળે છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>સાદું કે ચક્રવૃદ્ધિ વ્યાજ (તારીખના તફાવત સાથે) ગણતા વેપારીઓ અને ખેડૂતો</li>
+                    <li>GST અને નફાનો ગાળો તપાસતા દુકાનદારો</li>
+                    <li>દૂધ ફેટ અને લિટર મુજબ ભાવ ગણતા પશુપાલકો અને ડેરીઓ</li>
+                    <li>જમીનના માપ (વીઘા, એકર, ગુંઠા, ચો.ફૂટ) સરખાવતા ખરીદદારો</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>ઉપરના ટેબમાંથી તમારી જરૂરિયાત મુજબનું કેલ્ક્યુલેટર (વ્યાજ, GST, EMI, દૂધ ફેટ, જમીન વગેરે) પસંદ કરો.</li>
+                    <li>મૂળ રકમ, ટકાવારી, તારીખ કે માપ દાખલ કરો.</li>
+                    <li>સ્ક્રીન પર તરત સ્ટેપ-બાય-સ્ટેપ ગણતરી સ્લિપ જુઓ.</li>
+                    <li>પાર્ટીને મોકલવા માટે Print Slip અથવા Download PNG પર ક્લિક કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>ગામડાનું વ્યાજ (Vyaj) કેવી રીતે ગણાય છે?</strong><span>તમે શરૂઆત અને અંતિમ તારીખ વચ્ચેના ચોક્કસ દિવસો/મહિના પ્રમાણે માસિક ટકા (દા.ત. ૧.૫% કે ૨%) થી સાદું કે ચક્રવૃદ્ધિ વ્યાજ ગણી શકો છો.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું GST કેલ્ક્યુલેટરમાં GST ઉમેરવા અને કાઢવા બંને સુવિધા છે?</strong><span>હા, ૫%, ૧૨%, ૧૮%, ૨૮% GST ઉમેરી પણ શકાય છે અને કુલ રકમમાંથી GST અલગ પણ કાઢી શકાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>જમીન કન્વર્ટરમાં કયા એકમો છે?</strong><span>ચોરસ ફૂટ, ચોરસ મીટર, વીઘા, ગુંઠા, એકર અને હેક્ટર ઉપલબ્ધ છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>12-इन-1 भारतीय बिजनेस और ग्रामीण कैलकुलेटर हब</h2>
+            <p class="guide-sub">गांव का ब्याज, GST, लोन EMI, मुनाफा, दूध फैट रेट, जमीन (बीघा/एकड़) और दैनिक मजदूरी एक ही जगह कैलकुलेट करें।</p>
+            <p>व्यापारियों, किसानों और डेयरी संचालकों को रोजाना ऐसी गणनाओं की जरूरत होती है जो सामान्य मोबाइल कैलकुलेटर में आसानी से नहीं होतीं — जैसे तारीख के अनुसार मासिक ब्याज, बीघा-एकड़ रूपांतरण, दूध फैट दर और GST जोड़ना/हटाना। यह 12-इन-1 हब सभी जरूरी टूल्स को एक प्रिंटेबल पर्ची के साथ प्रदान करता है।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>तारीख के अंतर के साथ साधारण या चक्रवृद्धि ब्याज निकालने वाले व्यापारी और किसान</li>
+                    <li>GST और प्रॉफिट मार्जिन जांचने वाले दुकानदार</li>
+                    <li>फैट के अनुसार दूध की कीमत जांचने वाले किसान और डेयरी केंद्र</li>
+                    <li>जमीन की माप (बीघा, एकड़, गुंठा, वर्ग फुट) बदलने वाले खरीदार</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>ऊपर दिए गए टैब से अपना कैलकुलेटर (ब्याज, GST, EMI, दूध फैट, जमीन आदि) चुनें।</li>
+                    <li>मूलधन, दर, तारीख या माप की संख्या दर्ज करें।</li>
+                    <li>तुरंत विस्तृत गणना स्लिप देखें।</li>
+                    <li>दूसरों को भेजने के लिए Print Slip या Download PNG पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>गांव का ब्याज कैसे निकाला जाता है?</strong><span>आप प्रारंभ और समाप्ति तारीख के बीच के महीनों/दिनों के अनुसार मासिक प्रतिशत (जैसे 1.5% या 2%) से साधारण या चक्रवृद्धि ब्याज निकाल सकते हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या GST कैलकुलेटर में GST जोड़ने और घटाने दोनों के विकल्प हैं?</strong><span>हां, आप 5%, 12%, 18%, 28% GST जोड़ सकते हैं और कुल बिल में से GST अलग भी निकाल सकते हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>जमीन कन्वर्टर में कौन सी इकाइयां हैं?</strong><span>वर्ग फुट, वर्ग मीटर, बीघा, गुंठा, एकड़ और हेक्टेयर शामिल हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

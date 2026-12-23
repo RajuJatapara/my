@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -571,7 +573,7 @@
     <div id="print-parchi-container"></div>
 
     <!-- HTML2CANVAS SCRIPT -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
 
     <script>
         let items = [
@@ -793,7 +795,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -869,12 +871,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Mandi & Vyapar Parchi (Weight & Rate Slip) Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Mandi & Vyapar Parchi (Weight & Rate Slip) Maker</h1>
         <p class="guide-sub">Generate quick agricultural mandi, grain, cotton, and wholesale trade slips with bag count, weight, deduction, and net amount.</p>
         <p>In Indian agricultural mandis (APMC), grain markets, and wholesale trading, every transaction relies on a clear Parchi showing gross weight, tare/bag deduction, net weight, rate per 20 kg (Mann) or Quintal, and total payable amount. This Mandi & Vyapar Parchi Maker automates the math and produces a neat, printable or WhatsApp-ready slip.</p>
         <div class="tool-seo-grid">
@@ -903,6 +906,67 @@
             <div class="tool-seo-faq-item"><strong>Can I deduct commission or hamali charges?</strong><span>Yes, you can add deductions or extra charges so the final net payable figure is exact.</span></div>
             <div class="tool-seo-faq-item"><strong>Why use a digital Parchi instead of handwritten slips?</strong><span>Handwritten slips often have calculation mistakes or get lost; digital Parchis are accurate and easy to archive on WhatsApp.</span></div>
             <div class="tool-seo-faq-item"><strong>Is internet required after loading the page?</strong><span>Once loaded in your browser, calculations and slip previews work smoothly even on slow connections.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>મંડી અને વ્યાપાર પર્ચી (વજન અને ભાવ સ્લિપ) મેકર</h2>
+            <p class="guide-sub">ખેતીવાડી મંડી, અનાજ, કપાસ અને જથ્થાબંધ વેપાર માટે બોરી, વજન, કટ અને ચોખ્ખી રકમની પર્ચી બનાવો.</p>
+            <p>APMC માર્કેટ યાર્ડ અને ગ્રામ્ય વેપારમાં દરેક સોદા માટે વજન, બારદાન કટ, ૨૦ કિલો (મણ) કે ક્વિન્ટલ દીઠ ભાવ અને કુલ રકમ દર્શાવતી પર્ચી જરૂરી હોય છે. આ ટૂલ ગણતરી સરળ બનાવીને WhatsApp-રેડી પર્ચી તૈયાર કરે છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>APMC મંડીના આડતિયા અને અનાજ-કપાસના વેપારીઓ</li>
+                    <li>પાકનું વજન અને હિસાબ તપાસતા ખેડૂતો</li>
+                    <li>દૂધ, ઘંટી અને સ્થાનિક સર્વિસ દુકાનદારો</li>
+                    <li>વજન કાંટા અને સ્ક્રેપના વેપારીઓ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>પેઢીનું નામ, ગ્રાહક/ખેડૂતનું નામ અને તારીખ દાખલ કરો.</li>
+                    <li>વસ્તુ અથવા સેવાની વિગત, જથ્થો/વજન અને ભાવ/રકમ ઉમેરો.</li>
+                    <li>જમા રકમ અને બાકી રકમ તથા સ્ટેટસ (PAID / UNPAID) પસંદ કરો.</li>
+                    <li>Print અથવા Download PNG કરીને પર્ચી WhatsApp પર મોકલો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>આ પર્ચી કઈ ભાષામાં બને છે?</strong><span>તમે ઉપરથી English, ગુજરાતી કે हिंदी પસંદ કરો તે મુજબ પર્ચીના હેડિંગ્સ અપડેટ થાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું ઉધાર અને જમા બંને રકમ બતાવી શકાય?</strong><span>હા, કુલ રકમ, જમા રકમ અને બાકી રકમ ત્રણેય સ્પષ્ટ દેખાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>मंडी और व्यापार पर्ची (सेवा व वजन स्लिप) मेकर</h2>
+            <p class="guide-sub">कृषि मंडी, अनाज, सेवा और थोक व्यापार के लिए मात्रा, दर, जमा और बकाया राशि की पर्ची बनाएं।</p>
+            <p>APMC मंडी यार्ड और स्थानीय व्यापार में हर लेनदेन के लिए स्पष्ट पर्ची की जरूरत होती है। इस टूल से आप आइटम या सेवा का विवरण, मात्रा, राशि, जमा और बकाया भुगतान दर्ज करके साफ प्रिंटेबल या WhatsApp-रेडी पर्ची बना सकते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>APMC मंडी के आढ़तिया और अनाज-कपास व्यापारी</li>
+                    <li>फसल वजन और हिसाब जांचने वाले किसान</li>
+                    <li>आटा चक्की, डेयरी और स्थानीय सेवा दुकानदार</li>
+                    <li>कांटा और थोक व्यापारी</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>अपनी फर्म का नाम, ग्राहक/किसान का नाम और तारीख दर्ज करें।</li>
+                    <li>आइटम या सेवा, मात्रा और राशि जोड़ें।</li>
+                    <li>जमा राशि और भुगतान स्थिति (PAID / UNPAID) चुनें।</li>
+                    <li>Print या Download PNG करके पर्ची WhatsApp पर भेजें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>यह पर्ची किस भाषा में बनती है?</strong><span>ऊपर से English, ગુજરાતી या हिंदी चुनने पर पर्ची की हेडिंग उसी भाषा में बदल जाती है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या इसमें जमा और बकाया दोनों दिखते हैं?</strong><span>हां, कुल राशि, प्राप्त राशि और शेष बकाया स्पष्ट रूप से दिखाई देते हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

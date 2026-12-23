@@ -12,8 +12,10 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- html2canvas for Image sharing -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -1196,7 +1198,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1272,12 +1274,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Tuition & Coaching Fee Receipt Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Tuition & Coaching Fee Receipt Maker</h1>
         <p class="guide-sub">Issue official fee payment receipts for students with installment tracking, pending balance, and UPI/cash payment mode.</p>
         <p>Parents always appreciate a proper fee receipt when paying monthly or annual tuition fees, and tutors need a clear record of paid vs. pending fees. The Tuition & Coaching Fee Receipt Maker lets you enter student name, batch, fee period, total fees, amount paid, and balance due, generating a neat branded receipt in seconds.</p>
         <div class="tool-seo-grid">
@@ -1306,6 +1309,67 @@
             <div class="tool-seo-faq-item"><strong>Can I send this receipt directly to parents on WhatsApp?</strong><span>Yes, downloading the receipt as a crisp PNG lets you forward it to parents in seconds.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I add my class logo and signature?</strong><span>Yes, you can include your institute header and authorized signatory name.</span></div>
             <div class="tool-seo-faq-item"><strong>Is there any charge per receipt?</strong><span>No, you can generate unlimited fee receipts completely free.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>ટ્યુશન અને કોચિંગ ફી રસીદ (રિસિપ્ટ) મેકર</h2>
+            <p class="guide-sub">વિદ્યાર્થીનું નામ, બેચ, હપ્તાની વિગત, બાકી ફી અને Cash/UPI પેમેન્ટ મોડ સાથે ઓફિશિયલ ફી રસીદ બનાવો.</p>
+            <p>ટ્યુશન કે કોચિંગ ક્લાસમાં વાલીઓ ફી ભરે ત્યારે સ્વચ્છ રસીદ આપવાથી વિશ્વાસ વધે છે અને બાકી ફીનો હિસાબ પણ ચોખ્ખો રહે છે. આ ટૂલમાં કુલ ફી, ભરેલી ફી અને બાકી રકમ સ્પષ્ટ દેખાય છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>હોમ ટ્યુટર અને પ્રાઇવેટ કોચિંગ ક્લાસીસ</li>
+                    <li>કમ્પ્યુટર, સ્પોકન ઇંગ્લિશ અને હોબી ક્લાસીસ</li>
+                    <li>પ્લેગ્રુપ, પ્રી-સ્કૂલ અને હોસ્ટેલ</li>
+                    <li>વાંચનાલય (લાઇબ્રેરી) સંચાલકો</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>તમારા ક્લાસનું નામ, સરનામું અને સંપર્ક નંબર દાખલ કરો.</li>
+                    <li>રસીદ નંબર, તારીખ, વિદ્યાર્થીનું નામ, ધોરણ/બેચ અને ફીનો મહિનો લખો.</li>
+                    <li>કુલ ફી, અત્યારે ભરેલી રકમ અને પેમેન્ટ મોડ (Cash/UPI) પસંદ કરો.</li>
+                    <li>Download PNG કરીને વાલીને WhatsApp પર મોકલો અથવા પ્રિન્ટ કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું હપ્તાથી ભરેલી ફીમાં બાકી રકમ દેખાય છે?</strong><span>હા, કુલ ફી, જમા રકમ અને બાકી રકમ ત્રણેય રસીદ પર સ્પષ્ટ દેખાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું આ રસીદ વાલીને WhatsApp પર મોકલી શકાય?</strong><span>હા, PNG ડાઉનલોડ કરીને તરત WhatsApp પર મોકલી શકાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>ट्यूशन और कोचिंग फीस रसीद (रिसिप्ट) मेकर</h2>
+            <p class="guide-sub">छात्र का नाम, बैच, किस्त, बकाया फीस और Cash/UPI पेमेंट मोड के साथ आधिकारिक फीस रसीद बनाएं।</p>
+            <p>ट्यूशन या कोचिंग क्लास में अभिभावकों को फीस भुगतान की साफ रसीद देने से पारदर्शिता बनी रहती है और बकाया फीस का रिकॉर्ड भी सही रहता है। इस टूल में कुल फीस, जमा राशि और शेष राशि अपने आप दिखाई देती है।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>होम ट्यूटर और प्राइवेट कोचिंग संस्थान</li>
+                    <li>कंप्यूटर, स्पोकन इंग्लिश और हॉबी क्लासेस</li>
+                    <li>प्लेग्रुप, प्री-स्कूल और हॉस्टल</li>
+                    <li>रीडिंग लाइब्रेरी संचालक</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>अपने कोचिंग क्लास का नाम, पता और फोन नंबर दर्ज करें।</li>
+                    <li>रसीद नंबर, तारीख, छात्र का नाम, कक्षा/बैच और महीना भरें।</li>
+                    <li>कुल फीस, जमा की गई राशि और पेमेंट मोड (Cash/UPI) चुनें।</li>
+                    <li>Download PNG करके अभिभावकों को WhatsApp पर भेजें या प्रिंट करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या किस्तों में फीस भरने पर बकाया राशि दिखती है?</strong><span>हां, कुल फीस, जमा राशि और बकाया राशि रसीद पर साफ दिखाई देती है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या रसीद को WhatsApp पर भेजा जा सकता है?</strong><span>हां, PNG इमेज डाउनलोड करके सीधे अभिभावकों को भेज सकते हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

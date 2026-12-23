@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -597,7 +599,7 @@
     <div id="print-trip-container"></div>
 
     <!-- HTML2CANVAS SCRIPT -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
 
     <script>
         let tripRows = [
@@ -937,7 +939,7 @@ function render() {
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1013,12 +1015,13 @@ function render() {
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Transport & Vehicle Trip Sheet (Bhada Parchi) Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Transport & Vehicle Trip Sheet (Bhada Parchi) Maker</h1>
         <p class="guide-sub">Record vehicle number, driver details, route, freight charges, diesel/toll expenses, and net trip balance.</p>
         <p>Truck owners, tempo operators, tractor-trolley contractors, and travel agencies need an accurate record of every trip's freight (Bhada), advance received, diesel/toll expenses, and remaining balance. The Transport & Vehicle Trip Sheet Maker replaces messy pocket diaries with a structured digital Bhada Parchi you can print or send to the party on WhatsApp.</p>
         <div class="tool-seo-grid">
@@ -1047,6 +1050,67 @@ function render() {
             <div class="tool-seo-faq-item"><strong>Can I use this for passenger cab/taxi billing?</strong><span>Yes, simply enter pickup/drop locations, total kilometers or days, and driver allowance.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I share the Bhada Parchi directly with the party?</strong><span>Yes, click Download PNG and send it over WhatsApp immediately after unloading.</span></div>
             <div class="tool-seo-faq-item"><strong>Are trip records uploaded anywhere?</strong><span>No, all trip details remain private in your browser.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>ટ્રાન્સપોર્ટ અને વાહન ટ્રિપ શીટ (ભાડા પર્ચી) મેકર</h2>
+            <p class="guide-sub">ગાડી નંબર, ડ્રાઇવર વિગત, શરૂઆત-અંતિમ KM, કુલ અંતર, ખર્ચ અને ચોખ્ખું ભાડું ગણતી ટ્રિપ સ્લિપ બનાવો.</p>
+            <p>ટેમ્પો, ટ્રક, ટ્રેક્ટર અને ટ્રાવેલ્સ માલિકોને દરેક ફેરાના ભાડા, ચાલુ/અંતિમ કિલોમીટર, ડીઝલ-ટોલ ખર્ચ અને એડવાન્સનો ચોખ્ખો હિસાબ રાખવો પડે છે. આ ટૂલ કાગળની ડાયરીને બદલે સ્વચ્છ ડિજિટલ ભાડા પર્ચી તૈયાર કરે છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>માલવાહક ટેમ્પો, પિકઅપ અને ટ્રક માલિકો</li>
+                    <li>ટ્રાવેલ એજન્સી અને કેબ-ટેક્સી સંચાલકો</li>
+                    <li>ખેતીવાડી ટ્રેક્ટર અને હાર્વેસ્ટર ભાડે આપનારા</li>
+                    <li>ટ્રાન્સપોર્ટ બ્રોકર્સ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>ટ્રાવેલ્સ/ટ્રાન્સપોર્ટ નામ, ગાડી નંબર, ડ્રાઇવર અને પાર્ટીનું નામ દાખલ કરો.</li>
+                    <li>શરૂઆત KM અને અંતિમ KM લખો એટલે કુલ અંતર આપમેળે ગણાશે.</li>
+                    <li>રૂટની વિગત, ભાડું, ડીઝલ/ટોલ ખર્ચ અને એડવાન્સ જમા રકમ ભરો.</li>
+                    <li>ચોખ્ખું ચૂકવવાપાત્ર ભાડું તપાસીને Download PNG અથવા Print કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું KM ની ગણતરી આપમેળે થાય છે?</strong><span>હા, Start KM અને End KM નાખતા જ કુલ અંતર આપમેળે ગણાઈ જાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું Hindi કે English માં સ્લિપ બનાવી શકાય?</strong><span>હા, તમે ઉપરથી જે ભાષા પસંદ કરશો તેમાં સ્લિપના હેડિંગ્સ દેખાશે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>ट्रांसपोर्ट और वाहन ट्रिप शीट (भाड़ा पर्ची) मेकर</h2>
+            <p class="guide-sub">गाड़ी नंबर, ड्राइवर विवरण, प्रारंभ-अंतिम KM, कुल दूरी, खर्च और शुद्ध किराया दिखाने वाली ट्रिप स्लिप बनाएं।</p>
+            <p>टेम्पो, ट्रक, ट्रैक्टर और ट्रैवल एजेंसी मालिकों को हर ट्रिप के किराए, किलोमीटर, डीजल/टोल खर्च और एडवांस का स्पष्ट हिसाब रखना होता है। यह टूल साफ डिजिटल भाड़ा पर्ची तैयार करता है जिसे आप प्रिंट कर सकते हैं या पार्टी को WhatsApp पर भेज सकते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>मालवाहक टेम्पो, पिकअप और ट्रक मालिक</li>
+                    <li>ट्रैवल एजेंसी और कैब-टैक्सी संचालक</li>
+                    <li>कृषि ट्रैक्टर और हार्वेस्टर किराए पर देने वाले</li>
+                    <li>ट्रांसपोर्ट ब्रोकर</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>ट्रांसपोर्ट नाम, गाड़ी नंबर, ड्राइवर और ग्राहक का नाम दर्ज करें।</li>
+                    <li>Start KM और End KM डालें जिससे कुल दूरी अपने आप निकल आए।</li>
+                    <li>रूट विवरण, किराया, डीजल/टोल खर्च और एडवांस राशि भरें।</li>
+                    <li>कुल देय किराया जांचकर Download PNG या Print पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या किलोमीटर की गणना अपने आप होती है?</strong><span>हां, Start KM और End KM दर्ज करने पर कुल दूरी अपने आप अपडेट हो जाती है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या स्लिप हिंदी या अंग्रेजी में बनती है?</strong><span>हां, ऊपर से चुनी गई भाषा के अनुसार स्लिप के सभी लेबल अपडेट हो जाते हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

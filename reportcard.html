@@ -12,8 +12,10 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- html2canvas for Image sharing -->
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -1373,7 +1375,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1449,12 +1451,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>School & Tuition Student Report Card Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>School & Tuition Student Report Card Maker</h1>
         <p class="guide-sub">Generate structured academic progress reports with subject-wise marks, grades, percentage, attendance, and teacher remarks.</p>
         <p>Private tuition teachers, playgroups, and coaching institutes often spend hours formatting Excel or Word tables during exam results. The Student Report Card Maker streamlines result preparation: enter student details, subject marks, and max marks, and the tool automatically computes totals, percentage, pass/fail status, and grade—producing a neat printable or shareable report card.</p>
         <div class="tool-seo-grid">
@@ -1483,6 +1486,67 @@
             <div class="tool-seo-faq-item"><strong>Can I send the report card to parents on WhatsApp?</strong><span>Yes, downloading as a PNG makes it easy to send directly to parents' WhatsApp numbers.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I customize the subjects?</strong><span>Yes, you can add, rename, or remove subjects to match CBSE, GSEB, ICSE, or custom coaching tests.</span></div>
             <div class="tool-seo-faq-item"><strong>Is student marks data stored online?</strong><span>No, all student records remain strictly in your local browser.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>શાળા અને ટ્યુશન વિદ્યાર્થી રિપોર્ટ કાર્ડ (માર્કશીટ) મેકર</h2>
+            <p class="guide-sub">વિષય મુજબ ગુણ, ટકાવારી, ગ્રેડ, પાસ/ફેલ સ્ટેટસ અને શિક્ષકની નોંધ સાથે પ્રગતિ પત્રક બનાવો.</p>
+            <p>ટ્યુશન શિક્ષકો અને પ્રી-સ્કૂલને પરીક્ષાના પરિણામ વખતે માર્કશીટ બનાવવામાં ઘણો સમય લાગે છે. આ ટૂલમાં દરેક વિષયના ગુણ નાખતા જ કુલ માર્ક્સ, ટકાવારી અને ગ્રેડ આપમેળે ગણાઈ જાય છે.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>યુનિટ ટેસ્ટના પરિણામ આપતા ટ્યુશન શિક્ષકો</li>
+                    <li>સાપ્તાહિક કે માસિક ટેસ્ટ લેતા કોચિંગ ક્લાસીસ</li>
+                    <li>પ્લેગ્રુપ અને પ્રાથમિક શાળાઓ</li>
+                    <li>કમ્પ્યુટર અને તાલીમ સંસ્થાઓ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>સંસ્થાનું નામ, પરીક્ષાનું નામ અને શૈક્ષણિક વર્ષ દાખલ કરો.</li>
+                    <li>વિદ્યાર્થીનું નામ, રોલ નંબર, ધોરણ અને હાજરી ભરો.</li>
+                    <li>દરેક વિષયના મેળવેલ ગુણ અને કુલ ગુણ ઉમેરો — ટકા અને ગ્રેડ આપમેળે બનશે.</li>
+                    <li>શિક્ષકની નોંધ ઉમેરીને Print અથવા Download PNG કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું ટકાવારી અને ગ્રેડ આપમેળે ગણાય છે?</strong><span>હા, મેળવેલ કુલ ગુણના આધારે ટકાવારી અને ગ્રેડ આપમેળે ગણાઈ જાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું આ રિપોર્ટ કાર્ડ વાલીઓને મોકલી શકાય?</strong><span>હા, PNG ફોર્મેટમાં સેવ કરીને સીધું WhatsApp પર મોકલી શકાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>स्कूल और ट्यूशन छात्र रिपोर्ट कार्ड (मार्कशीट) मेकर</h2>
+            <p class="guide-sub">विषयवार अंक, प्रतिशत, ग्रेड, पास/फेल स्थिति और शिक्षक टिप्पणी के साथ प्रगति पत्र बनाएं।</p>
+            <p>ट्यूशन शिक्षकों और कोचिंग संस्थानों को परीक्षा परिणाम के समय मार्कशीट बनाने में काफी समय लगता है। इस टूल में विषय और अंक दर्ज करने पर कुल अंक, प्रतिशत और ग्रेड अपने आप गणना हो जाते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>यूनिट टेस्ट का परिणाम देने वाले ट्यूशन शिक्षक</li>
+                    <li>साप्ताहिक या मासिक टेस्ट लेने वाले कोचिंग सेंटर</li>
+                    <li>प्लेग्रुप और प्राथमिक विद्यालय</li>
+                    <li>कंप्यूटर और वोकेशनल ट्रेनिंग संस्थान</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>स्कूल या कोचिंग का नाम, परीक्षा का शीर्षक और सत्र दर्ज करें।</li>
+                    <li>छात्र का नाम, रोल नंबर, कक्षा और उपस्थिति भरें।</li>
+                    <li>प्रत्येक विषय के प्राप्तांक और पूर्णांक जोड़ें — प्रतिशत व ग्रेड अपने आप निकल आएंगे।</li>
+                    <li>शिक्षक की टिप्पणी लिखकर Print या Download PNG करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या प्रतिशत और ग्रेड की गणना अपने आप होती है?</strong><span>हां, कुल प्राप्तांक के आधार पर प्रतिशत और ग्रेड स्वतः अपडेट हो जाते हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या रिपोर्ट कार्ड अभिभावकों को WhatsApp पर भेज सकते हैं?</strong><span>हां, PNG डाउनलोड करके सीधे अभिभावकों को भेज सकते हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

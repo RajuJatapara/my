@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -689,7 +691,7 @@
                 <div class="qr-image-wrapper">
                     <img id="d-qr-img" class="qr-main-img" src="" alt="QR Code">
                     <div class="qr-center-logo" id="d-center-logo" style="display:none">
-                        <img id="d-logo-img" src="">
+                        <img alt=\"Preview image\" id="d-logo-img" src="">
                     </div>
                 </div>
 
@@ -700,7 +702,7 @@
 
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src=\"https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js\" defer></script>
     <script>
         const app = {
             qrType: 'upi',
@@ -910,7 +912,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -986,12 +988,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>UPI Payment & Business QR Code Standee Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>UPI Payment & Business QR Code Standee Maker</h1>
         <p class="guide-sub">Create custom branded 'Scan & Pay' UPI QR standees and WhatsApp/Website QR posters ready to print for your shop counter.</p>
         <p>Every retail shop, tea stall, clinic, and delivery rider needs a clear UPI QR code at the counter. Plain black-and-white QR printouts fade easily and lack shop branding. The UPI & Business QR Code Standee Maker lets you generate a verified UPI payment QR code (compatible with GPay, PhonePe, Paytm, BHIM) inside a colorful standee frame with your shop name and phone number.</p>
         <div class="tool-seo-grid">
@@ -1020,6 +1023,67 @@
             <div class="tool-seo-faq-item"><strong>Do you charge any transaction fee?</strong><span>Zero fees. The QR encodes your own UPI ID directly, so money goes straight to your bank account.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I create a QR code for my Google Review or WhatsApp link?</strong><span>Yes, switch to URL/Link mode and paste your WhatsApp `wa.me` or Google Review link.</span></div>
             <div class="tool-seo-faq-item"><strong>Should I test the QR before printing?</strong><span>Yes, we always recommend scanning the preview QR with your own UPI app to verify your registered name appears correctly.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>UPI પેમેન્ટ અને બિઝનેસ QR કોડ સ્ટેન્ડી મેકર</h2>
+            <p class="guide-sub">GPay, PhonePe, Paytm માટે દુકાનના નામ અને લોગો સાથે પ્રિન્ટ-રેડી 'Scan & Pay' UPI QR સ્ટેન્ડી બનાવો.</p>
+            <p>દરેક દુકાન, ચાની કીટલી, ક્લિનિક અને ડિલિવરી સર્વિસ પાસે કાઉન્ટર પર સ્વચ્છ UPI QR કોડ હોવો જરૂરી છે. આ ટૂલમાં તમે તમારું UPI ID, વેબસાઇટ લિંક કે WhatsApp નંબર નાખીને રંગબેરંગી સ્ટેન્ડી ફ્રેમ સાથે QR કોડ બનાવી શકો છો.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>રિટેલ દુકાનો, મેડિકલ અને કરિયાણા સ્ટોર</li>
+                    <li>હોટલ, રેસ્ટોરન્ટ અને કેફે કાઉન્ટર</li>
+                    <li>રિક્ષા/કેબ ડ્રાઇવર અને હોમ ડિલિવરી પાર્ટનર</li>
+                    <li>Google Review કે WhatsApp QR લગાવતા બિઝનેસ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>QR નો પ્રકાર પસંદ કરો: UPI Payment, Website Link, WhatsApp અથવા Wi-Fi.</li>
+                    <li>તમારું સાચું UPI ID અને દુકાનનું નામ દાખલ કરો.</li>
+                    <li>સ્ટેન્ડીની કલર થીમ પસંદ કરો અને તમારા ફોનથી QR સ્કેન કરીને ચકાસો.</li>
+                    <li>Download PNG કરીને પ્રિન્ટ અને લેમિનેશન કરાવો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું આ UPI QR બધી પેમેન્ટ એપમાં ચાલશે?</strong><span>હા, તે NPCI ના સ્ટાન્ડર્ડ `upi://pay` ફોર્મેટમાં બને છે એટલે GPay, PhonePe, Paytm અને BHIM માં ચાલે છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું પ્રિન્ટ કરતા પહેલા QR સ્કેન કરીને ચેક કરવું જોઈએ?</strong><span>હા, હંમેશા તમારા પોતાના ફોનથી QR સ્કેન કરીને તમારું નામ ખાતરી કર્યા પછી જ પ્રિન્ટ કરાવો.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>UPI पेमेंट और बिजनेस QR कोड स्टैन्डी मेकर</h2>
+            <p class="guide-sub">GPay, PhonePe, Paytm के लिए दुकान के नाम और लोगो के साथ प्रिंट-रेडी 'Scan & Pay' UPI QR स्टैन्डी बनाएं।</p>
+            <p>हर दुकान, क्लीनिक, कैफे और डिलीवरी सेवा के काउंटर पर एक साफ UPI QR कोड होना जरूरी है। इस टूल में आप अपनी UPI ID, वेबसाइट या WhatsApp नंबर डालकर आकर्षक फ्रेम वाला QR पोस्टर बना सकते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>रिटेल दुकानें, मेडिकल और किराना स्टोर</li>
+                    <li>रेस्टोरेंट और कैफे काउंटर</li>
+                    <li>ऑटो/कैब ड्राइवर और डिलीवरी पार्टनर</li>
+                    <li>वेबसाइट या WhatsApp QR शेयर करने वाले व्यवसाय</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>QR प्रकार चुनें: UPI Payment, Website URL, WhatsApp या Wi-Fi।</li>
+                    <li>अपनी सही UPI ID और दुकान का नाम दर्ज करें।</li>
+                    <li>फ्रेम थीम चुनें और अपने फोन से QR स्कैन करके जांचें।</li>
+                    <li>Download PNG करके प्रिंट और लेमिनेट करवाएं।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या यह UPI QR सभी पेमेंट ऐप्स में काम करेगा?</strong><span>हां, यह मानक `upi://pay` फॉर्मेट में बनता है जो GPay, PhonePe, Paytm और BHIM सभी में काम करता है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या प्रिंट करने से पहले QR स्कैन करके देखना चाहिए?</strong><span>हां, प्रिंट कराने से पहले हमेशा अपने फोन से QR स्कैन करके नाम की पुष्टि करें।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

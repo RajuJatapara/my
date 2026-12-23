@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -538,7 +540,7 @@
             <!-- TAB 3: WEBSITE BUTTON CODE -->
             <div id="tab-3" class="tab-body">
                 <div class="grp-label">HTML Button Code for Your Website</div>
-                <div class="code-box" id="code-html-btn">&lt;a href="..." target="_blank" class="wa-btn"&gt;&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt; Chat on WhatsApp&lt;/a&gt;</div>
+                <div class="code-box" id="code-html-btn">&lt;a href="..." target="_blank" rel="noopener noreferrer" class="wa-btn"&gt;&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt; Chat on WhatsApp&lt;/a&gt;</div>
                 <button class="action-btn-main" onclick="copyHTMLCode()"><i class="fas fa-code"></i> Copy HTML Embed Code</button>
             </div>
 
@@ -546,7 +548,7 @@
             <div id="tab-4" class="tab-body">
                 <div class="grp-label">Live Scan-to-Chat QR Code</div>
                 <div style="text-align:center; background:rgba(255,255,255,0.05); padding:20px; border-radius:14px; border:1px solid rgba(255,255,255,0.08)">
-                    <img id="qr-img-share" src="" style="width:160px; height:160px; background:#fff; padding:8px; border-radius:12px; margin-bottom:15px">
+                    <img alt=\"Preview image\" id="qr-img-share" src="" style="width:160px; height:160px; background:#fff; padding:8px; border-radius:12px; margin-bottom:15px">
                     <div style="font-size:11.5px; color:#cbd5e1; margin-bottom:15px">Scan QR code to start direct WhatsApp chat!</div>
                     <button type="button" class="action-btn-main" onclick="downloadChatQR()" style="width:100%; border-radius:10px; font-weight:800; font-size:12px;"><i class="fas fa-download"></i> Download QR Code (PNG)</button>
                 </div>
@@ -660,7 +662,7 @@
             _('code-wa-link').innerText = waLink;
 
             // Embed HTML Button Code
-            const htmlCode = `<a href="${waLink}" target="_blank" style="background:#25d366; color:#fff; padding:12px 24px; border-radius:30px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>`;
+            const htmlCode = `<a href="${waLink}" target="_blank" rel="noopener noreferrer" style="background:#25d366; color:#fff; padding:12px 24px; border-radius:30px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>`;
             _('code-html-btn').innerText = htmlCode;
 
             // QR Code
@@ -727,7 +729,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -803,12 +805,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>WhatsApp Direct Chat & Quick Business Link Generator</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>WhatsApp Direct Chat & Quick Business Link Generator</h1>
         <p class="guide-sub">Send WhatsApp messages without saving unknown numbers and generate custom wa.me click-to-chat links with pre-filled text.</p>
         <p>Shopkeepers, delivery riders, and office staff often need to send a bill, location, or message to a customer on WhatsApp without cluttering their phonebook with hundreds of temporary contacts. The WhatsApp Direct Chat & Link Generator lets you enter any 10-digit mobile number with country code, type an optional pre-filled message, and open the chat immediately—or copy a shareable wa.me link and QR code for your website and Instagram bio.</p>
         <div class="tool-seo-grid">
@@ -837,6 +840,67 @@
             <div class="tool-seo-faq-item"><strong>Does it work on both mobile and WhatsApp Web?</strong><span>Yes, on mobile it opens the WhatsApp app, and on desktop it opens WhatsApp Web or the desktop app.</span></div>
             <div class="tool-seo-faq-item"><strong>Are the phone numbers or messages I type saved anywhere?</strong><span>No, the link is constructed locally in your browser and never logged or stored on any server.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I use international numbers?</strong><span>Yes, just enter the appropriate country code along with the phone number.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>WhatsApp ડાયરેક્ટ ચેટ અને ક્વિક બિઝનેસ લિંક જનરેટર</h2>
+            <p class="guide-sub">નંબર સેવ કર્યા વગર કોઈપણ ગ્રાહકને WhatsApp મેસેજ મોકલો અને તમારી કસ્ટમ wa.me લિંક બનાવો.</p>
+            <p>દુકાનદારો અને ઓફિસ સ્ટાફને ઘણીવાર નવા ગ્રાહકને બિલ કે લોકેશન મોકલવા માટે ફોનમાં નંબર સેવ કરવો પડે છે. આ ટૂલથી તમે દેશનો કોડ (+91) અને ૧૦ અંકનો નંબર નાખીને સીધી WhatsApp ચેટ ખોલી શકો છો અથવા શેર કરવા માટે wa.me લિંક બનાવી શકો છો.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>નંબર સેવ કર્યા વગર બિલ મોકલતા દુકાનદારો</li>
+                    <li>કસ્ટમર સપોર્ટ અને રિસેપ્શનિસ્ટ</li>
+                    <li>Instagram કે વેબસાઇટ માટે 'Chat on WhatsApp' લિંક બનાવતા બિઝનેસ</li>
+                    <li>ડિલિવરી અને ફિલ્ડ સ્ટાફ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>Country Code (+91) પસંદ કરો અને ૧૦ અંકનો મોબાઈલ નંબર લખો.</li>
+                    <li>જરૂર હોય તો તૈયાર મેસેજ ટેક્સ્ટ લખો કે ટેમ્પલેટ પસંદ કરો.</li>
+                    <li>'Open Direct Chat' પર ક્લિક કરીને તરત ચેટ શરૂ કરો.</li>
+                    <li>અથવા જનરેટ થયેલી `wa.me` લિંક કોપી કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું સામેવાળાનો નંબર ફોનમાં સેવ કરવો પડે છે?</strong><span>ના, નંબર સેવ કર્યા વગર સીધી ચેટ ખૂલી જાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું અહીં નાખેલા નંબર ક્યાંય સેવ થાય છે?</strong><span>ના, લિંક તમારા બ્રાઉઝરમાં જ બને છે અને કોઈ સર્વર પર સેવ થતી નથી.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>WhatsApp डायरेक्ट चैट और क्विक बिजनेस लिंक जनरेटर</h2>
+            <p class="guide-sub">नंबर सेव किए बिना किसी को भी WhatsApp मैसेज भेजें और कस्टम wa.me लिंक बनाएं।</p>
+            <p>दुकानदारों और ऑफिस स्टाफ को अक्सर बिल या जानकारी भेजने के लिए अनजान नंबर फोन में सेव करने पड़ते हैं। इस टूल से आप देश कोड (+91) और 10 अंकों का नंबर डालकर सीधे WhatsApp चैट खोल सकते हैं या शेयर करने के लिए wa.me लिंक बना सकते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>नंबर सेव किए बिना बिल भेजने वाले दुकानदार</li>
+                    <li>कस्टमर सपोर्ट और रिसेप्शन टीम</li>
+                    <li>Instagram या वेबसाइट के लिए WhatsApp लिंक बनाने वाले बिजनेस</li>
+                    <li>डिलीवरी और फील्ड एजेंट्स</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>Country Code (+91) चुनें और 10 अंकों का मोबाइल नंबर दर्ज करें।</li>
+                    <li>चाहें तो पहले से लिखा हुआ मैसेज जोड़ें।</li>
+                    <li>'Open Direct Chat' पर क्लिक करके तुरंत चैट शुरू करें।</li>
+                    <li>या बनी हुई `wa.me` लिंक कॉपी करके उपयोग करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या चैट करने के लिए नंबर सेव करना जरूरी है?</strong><span>नहीं, बिना नंबर सेव किए सीधे WhatsApp चैट खुल जाती है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या यहां दर्ज नंबर कहीं सेव होते हैं?</strong><span>नहीं, यह लिंक केवल आपके ब्राउज़र में बनती है और किसी सर्वर पर स्टोर नहीं होती।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

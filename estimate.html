@@ -12,6 +12,8 @@
     <!-- FontAwesome 6.4.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -1109,7 +1111,7 @@
             // Logo
             const logoWrap = _('inv-logo-wrap');
             if (app.logoUrl) {
-                logoWrap.innerHTML = `<img src="${app.logoUrl}" class="inv-logo-img">`;
+                logoWrap.innerHTML = `<img alt=\"Preview image\" src="${app.logoUrl}" class="inv-logo-img">`;
             } else {
                 logoWrap.innerHTML = '';
             }
@@ -1230,7 +1232,7 @@
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1306,12 +1308,13 @@
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Business Quotation & Estimate Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Business Quotation & Estimate Maker</h1>
         <p class="guide-sub">Prepare professional cost estimates and project quotations with itemized rates, labor charges, and validity terms.</p>
         <p>Before confirming a big order or construction/service job, clients always ask for a written quotation (Estimate). Sending an unorganized text message looks unprofessional and leads to misunderstandings later. The Business Quotation & Estimate Maker lets you prepare an itemized estimate with quantity, rate, taxes/charges, and terms & conditions ready to print or share as a PDF/image.</p>
         <div class="tool-seo-grid">
@@ -1340,6 +1343,69 @@
             <div class="tool-seo-faq-item"><strong>Can I include terms and conditions on the estimate?</strong><span>Yes, there is a dedicated notes/terms section where you can mention advance percentage, delivery timeline, and validity.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I download the quotation for WhatsApp?</strong><span>Yes, export it as a crisp PNG or PDF using the Print/Download buttons.</span></div>
             <div class="tool-seo-faq-item"><strong>Does it calculate totals automatically?</strong><span>Yes, line-item amounts, subtotals, discounts, and grand totals are calculated live as you type.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>બિઝનેસ GST ઇન્વોઇસ અને એસ્ટિમેટ (ક્વોટેશન) મેકર</h2>
+            <p class="guide-sub">CGST/SGST અથવા IGST ટેક્સ ગણતરી, બેંક વિગત અને UPI QR સાથે પ્રોફેશનલ ક્વોટેશન અને બિલ બનાવો.</p>
+            <p>મોટો ઓર્ડર કે કોન્ટ્રાક્ટ કામ શરૂ કરતા પહેલા ગ્રાહક હંમેશા લેખિત ક્વોટેશન (Estimate) કે GST બિલ માંગે છે. આ ટૂલની મદદથી તમે પાર્ટીની વિગત, GSTIN, આઈટમ મુજબ ટેક્સ ટકાવારી, ડિસ્કાઉન્ટ, બેંક/UPI વિગતો અને શરતો ઉમેરીને ચોખ્ખું પ્રિન્ટ-રેડી બિલ બનાવી શકો છો.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>સિવિલ કોન્ટ્રાક્ટર, સુથાર, પ્લમ્બર, ઇલેક્ટ્રિશિયન અને સોલાર ડીલર</li>
+                    <li>હાર્ડવેર, ઇલેક્ટ્રોનિક્સ અને મશીનરી સપ્લાયર્સ</li>
+                    <li>ઇવેન્ટ પ્લાનર અને કેટરર્સ</li>
+                    <li>ફ્રીલાન્સર્સ અને B2B વેપારીઓ</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>તમારી પેઢીનું નામ, સરનામું, ફોન અને GSTIN (જો લાગુ હોય તો) દાખલ કરો.</li>
+                    <li>ગ્રાહકનું નામ અને ઇન્વોઇસ/ક્વોટેશન નંબર તથા તારીખ પસંદ કરો.</li>
+                    <li>દરેક આઈટમનો ભાવ, જથ્થો અને GST દર ઉમેરો — કુલ રકમ આપમેળે ગણાશે.</li>
+                    <li>પેમેન્ટ શરતો તપાસીને Print અથવા Download PNG પર ક્લિક કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>ક્વોટેશન (Estimate) અને ટેક્સ ઇન્વોઇસમાં શું ફેર છે?</strong><span>ક્વોટેશન કામ શરૂ થતા પહેલા અંદાજિત ભાવ બતાવવા માટે અપાય છે, જ્યારે માલ/સેવા આપ્યા પછી ફાઇનલ ટેક્સ ઇન્વોઇસ બને છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું આમાં CGST+SGST અને IGST બંને ગણાય છે?</strong><span>હા, તમે રાજ્યની અંદરના વેચાણ માટે CGST/SGST અથવા આંતર-રાજ્ય માટે IGST પસંદ કરી શકો છો.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું ફાઈલિંગ પહેલા આંકડા ચકાસવા જરૂરી છે?</strong><span>હા, આ એક હેલ્પર ટેમ્પલેટ છે, તેથી સત્તાવાર રિટર્ન ભરતા પહેલા ટેક્સ દર ચકાસી લેવા.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>बिजनेस GST इनवॉइस और एस्टिमेट (कोटेशन) मेकर</h2>
+            <p class="guide-sub">CGST/SGST या IGST गणना, बैंक विवरण और UPI QR के साथ प्रोफेशनल कोटेशन और बिल बनाएं।</p>
+            <p>किसी भी बड़े ऑर्डर या कॉन्ट्रैक्ट काम को शुरू करने से पहले ग्राहक लिखित कोटेशन (Estimate) या GST बिल मांगते हैं। इस टूल से आप पार्टी विवरण, GSTIN, आइटम दर, टैक्स प्रतिशत, छूट, बैंक/UPI जानकारी और नियम जोड़कर साफ और प्रिंट-रेडी डॉक्यूमेंट बना सकते हैं।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>सिविल कॉन्ट्रैक्टर, कारपेंटर, इलेक्ट्रिशियन और सोलर डीलर</li>
+                    <li>हार्डवेयर, इलेक्ट्रॉनिक्स और मशीनरी सप्लायर्स</li>
+                    <li>इवेंट प्लानर और कैटरिंग सेवाएं</li>
+                    <li>फ्रीलांसर और B2B व्यापारी</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>अपनी फर्म का नाम, पता, फोन और GSTIN (यदि लागू हो) दर्ज करें।</li>
+                    <li>ग्राहक विवरण, कोटेशन/इनवॉइस नंबर और तारीख चुनें।</li>
+                    <li>आइटम, मात्रा, दर और GST स्लैब जोड़ें — कुल राशि अपने आप जुड़ जाएगी।</li>
+                    <li>नियम व शर्तें जांचकर Print या Download PNG पर क्लिक करें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>कोटेशन (Estimate) और टैक्स इनवॉइस में क्या अंतर है?</strong><span>कोटेशन काम शुरू करने से पहले कीमत का अनुमान देने के लिए होता है, जबकि सप्लाई के बाद फाइनल टैक्स इनवॉइस जारी किया जाता है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या इसमें CGST/SGST और IGST दोनों विकल्प हैं?</strong><span>हां, आप राज्य के भीतर और अंतर-राज्यीय सप्लाई के अनुसार टैक्स चुन सकते हैं।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या आधिकारिक रिटर्न से पहले गणना जांचनी चाहिए?</strong><span>हां, यह एक सहायक टेम्पलेट टूल है, इसलिए आधिकारिक GST फाइलिंग से पहले सभी दरें अवश्य जांच लें।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>

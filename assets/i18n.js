@@ -1,5 +1,4 @@
-document.write('<script src="assets/config.js"></script>');
-document.write('<script src="assets/translations.js"></script>');
+// config.js and translations.js are loaded directly in HTML <head> before i18n.js (avoiding document.write)
 
 function setLanguage(lang) {
     if (!i18nData[lang]) lang = 'en';
@@ -1253,21 +1252,113 @@ function setLanguage(lang) {
         }, 3000);
     }
 
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", () => {
-            injectModal();
-            setupHeaderButtons();
-            setupAdsenseLayout();
-            setupAdsterraBanner();
-            setupHelplineLinks();
-            setupPWA();
+    function setupGlobalResponsiveAndA11y() {
+        if (!document.getElementById('global-responsive-a11y')) {
+            const style = document.createElement('style');
+            style.id = 'global-responsive-a11y';
+            style.textContent = `
+                html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+                img, svg, canvas, iframe { max-width: 100%; }
+                body:has(.tool-seo-guide) {
+                    height: auto !important;
+                    min-height: 100vh !important;
+                    overflow-y: auto !important;
+                    overflow-x: hidden !important;
+                }
+                .app-body {
+                    flex: none !important;
+                    height: calc(100vh - 64px);
+                    min-height: 600px;
+                    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+                }
+                /* Subtle custom dark scrollbar for tool panels */
+                .tab-body::-webkit-scrollbar, .controls-panel::-webkit-scrollbar, .preview-panel::-webkit-scrollbar {
+                    width: 6px;
+                    height: 6px;
+                }
+                .tab-body::-webkit-scrollbar-thumb, .controls-panel::-webkit-scrollbar-thumb, .preview-panel::-webkit-scrollbar-thumb {
+                    background: rgba(148, 163, 184, 0.28);
+                    border-radius: 6px;
+                }
+                .tab-body::-webkit-scrollbar-thumb:hover, .controls-panel::-webkit-scrollbar-thumb:hover, .preview-panel::-webkit-scrollbar-thumb:hover {
+                    background: rgba(251, 191, 36, 0.5);
+                }
+                /* Accessible focus ring & smooth control polish */
+                input:focus, select:focus, textarea:focus {
+                    outline: none;
+                    border-color: #fbbf24 !important;
+                    box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.15);
+                }
+                .tool-seo-guide {
+                    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+                }
+                .tool-seo-faq-item {
+                    transition: border-color 0.2s ease, transform 0.15s ease;
+                }
+                .tool-seo-faq-item:hover {
+                    border-color: rgba(251, 191, 36, 0.38) !important;
+                }
+                @media (max-width: 900px) {
+                    .app-body {
+                        height: auto !important;
+                        min-height: 0 !important;
+                        flex-direction: column !important;
+                        border-bottom: none;
+                    }
+                    .controls-panel, .editor-panel, .form-panel, .settings-panel {
+                        width: 100% !important;
+                        max-width: 100% !important;
+                        border-right: none !important;
+                        border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+                    }
+                    .preview-panel, .canvas-panel, .preview-area {
+                        width: 100% !important;
+                        max-width: 100% !important;
+                        padding: 16px 12px !important;
+                        overflow-x: auto !important;
+                        -webkit-overflow-scrolling: touch;
+                    }
+                }
+                @media (max-width: 768px) {
+                    .navbar, .app-header { flex-wrap: wrap !important; gap: 8px !important; padding: 10px 12px !important; height: auto !important; }
+                    .main-container, .workspace, .app-container, .container { max-width: 100% !important; overflow-x: hidden; }
+                    input, select, textarea { max-width: 100%; box-sizing: border-box; }
+                    button, .btn, .lang-btn, .back-btn, .back-btn-nav { min-height: 36px; }
+                }
+                @media print {
+                    html, body { overflow: visible !important; height: auto !important; }
+                    .app-body { height: auto !important; min-height: 0 !important; border-bottom: none !important; }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        if (!document.querySelector('main, [role="main"]')) {
+            const mainEl = document.querySelector('.main-container, .workspace, .app-container, .container, .article-container, .blog-container');
+            if (mainEl) mainEl.setAttribute('role', 'main');
+        }
+
+        document.querySelectorAll('button, a').forEach(el => {
+            if (!el.getAttribute('aria-label') && el.innerText.trim() === '') {
+                const title = el.getAttribute('title') || (el.className && el.className.includes('del') ? 'Delete item' : 'Action button');
+                el.setAttribute('aria-label', title);
+            }
         });
-    } else {
+    }
+
+    function initAll() {
+        setupGlobalResponsiveAndA11y();
         injectModal();
         setupHeaderButtons();
         setupAdsenseLayout();
         setupAdsterraBanner();
         setupHelplineLinks();
         setupPWA();
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initAll);
+    } else {
+        initAll();
     }
 })();

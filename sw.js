@@ -1,24 +1,12 @@
-const CACHE_NAME = 'tools-hub-cache-v15';
+const CACHE_NAME = 'tools-hub-cache-v24';
 const ASSETS = [
     './',
     './index.html',
-    './ad.html',
     './bill.html',
     './calculator.html',
-    './calendar.html',
-    './catalog.html',
-    './cert.html',
     './estimate.html',
-    './festival.html',
-    './idcard.html',
-    './kankotri.html',
-    './label.html',
-    './letterhead.html',
-    './menu.html',
     './parchi.html',
     './qr.html',
-    './rateboard.html',
-    './resume.html',
     './salary.html',
     './tripsheet.html',
     './vcard.html',
@@ -27,7 +15,6 @@ const ASSETS = [
     './reportcard.html',
     './tuitionreceipt.html',
     './attendance.html',
-    './timetable.html',
     './blog.html',
     './blogInterestCalculation.html',
     './blogGstBillingGuide.html',
@@ -109,17 +96,15 @@ self.addEventListener('fetch', event => {
         );
         return;
     }
-    
+
     // List of static pages to map extensionless requests to .html in cache
     const staticPages = [
-        'ad', 'bill', 'calculator', 'calendar', 'catalog', 'cert', 'estimate', 'festival', 
-        'idcard', 'kankotri', 'label', 'letterhead', 'menu', 'parchi', 'qr', 'rateboard', 
-        'resume', 'salary', 'tripsheet', 'vcard', 'wa', 'cashcounter', 'reportcard', 
-        'tuitionreceipt', 'attendance', 'timetable', 'privacy', 'terms', 'about', 'contact', 'blog',
+        'bill', 'calculator', 'estimate', 'parchi', 'qr', 'salary', 'tripsheet', 'vcard', 'wa', 'cashcounter', 'reportcard',
+        'tuitionreceipt', 'attendance', 'privacy', 'terms', 'about', 'contact', 'blog',
         'blogInterestCalculation', 'blogGstBillingGuide', 'blogVisitingCardDesign',
         'blogMandiCropBagWeights', 'blogAttaChakkiMilkBilling', 'blogCoachingFeeAttendanceManagement'
     ];
-    
+
     const pageName = path.split('/').pop();
     if (staticPages.includes(pageName)) {
         const newUrl = urlObj.origin + path + '.html' + urlObj.search;

@@ -14,6 +14,8 @@
     <!-- html2pdf.js Bundle -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <!-- i18n Translation Engine -->
+    <script src="assets/config.js"></script>
+    <script src="assets/translations.js"></script>
     <script src="assets/i18n.js"></script>
 
     <style>
@@ -1184,7 +1186,7 @@
             // Avatar
             const avatarBox = _('d-avatar-box');
             if (app.avatarUrl) {
-                avatarBox.innerHTML = `<img src="${app.avatarUrl}">`;
+                avatarBox.innerHTML = `<img alt=\"Preview image\" src="${app.avatarUrl}">`;
             } else {
                 avatarBox.innerHTML = `<i class="fas fa-user"></i>`;
             }
@@ -1211,10 +1213,10 @@
             const map = _('v-map').value.trim();
 
             let count = 0;
-            if (_('k-phone').checked && phone) { actionGrid.innerHTML += `<a href="tel:${phone}" class="vc-act-btn" target="_blank"><i class="fas fa-phone"></i> Call</a>`; count++; }
-            if (_('k-wa').checked && wa) { actionGrid.innerHTML += `<a href="https://api.whatsapp.com/send?phone=${wa.replace(/[^0-9]/g, '')}" class="vc-act-btn" target="_blank"><i class="fab fa-whatsapp" style="color:#25d366"></i> WhatsApp</a>`; count++; }
-            if (_('k-email').checked && email) { actionGrid.innerHTML += `<a href="mailto:${email}" class="vc-act-btn" target="_blank"><i class="fas fa-envelope"></i> Email</a>`; count++; }
-            if (_('k-map').checked && map) { actionGrid.innerHTML += `<a href="${map}" class="vc-act-btn" target="_blank"><i class="fas fa-location-dot" style="color:#f87171"></i> Location</a>`; count++; }
+            if (_('k-phone').checked && phone) { actionGrid.innerHTML += `<a href="tel:${phone}" class="vc-act-btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-phone"></i> Call</a>`; count++; }
+            if (_('k-wa').checked && wa) { actionGrid.innerHTML += `<a href="https://api.whatsapp.com/send?phone=${wa.replace(/[^0-9]/g, '')}" class="vc-act-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" style="color:#25d366"></i> WhatsApp</a>`; count++; }
+            if (_('k-email').checked && email) { actionGrid.innerHTML += `<a href="mailto:${email}" class="vc-act-btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i> Email</a>`; count++; }
+            if (_('k-map').checked && map) { actionGrid.innerHTML += `<a href="${map}" class="vc-act-btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-location-dot" style="color:#f87171"></i> Location</a>`; count++; }
 
             if (count > 0) {
                 actionGrid.style.display = 'grid';
@@ -1260,15 +1262,15 @@
             const fb = _('v-fb').value.trim();
             const li = _('v-li').value.trim();
 
-            if (_('k-web').checked && web) linkList.innerHTML += `<a href="${web}" target="_blank" class="vc-link-item"><i class="fas fa-globe"></i> ${web.replace('https://', '')}</a>`;
-            if (_('k-insta').checked && insta) linkList.innerHTML += `<a href="${insta}" target="_blank" class="vc-link-item"><i class="fab fa-instagram" style="color:#e1306c"></i> Instagram Profile</a>`;
-            if (_('k-fb').checked && fb) linkList.innerHTML += `<a href="${fb}" target="_blank" class="vc-link-item"><i class="fab fa-facebook" style="color:#1877f2"></i> Facebook Page</a>`;
-            if (_('k-li').checked && li) linkList.innerHTML += `<a href="${li}" target="_blank" class="vc-link-item"><i class="fab fa-linkedin" style="color:#0a66c2"></i> LinkedIn Profile</a>`;
+            if (_('k-web').checked && web) linkList.innerHTML += `<a href="${web}" target="_blank" rel="noopener noreferrer" class="vc-link-item"><i class="fas fa-globe"></i> ${web.replace('https://', '')}</a>`;
+            if (_('k-insta').checked && insta) linkList.innerHTML += `<a href="${insta}" target="_blank" rel="noopener noreferrer" class="vc-link-item"><i class="fab fa-instagram" style="color:#e1306c"></i> Instagram Profile</a>`;
+            if (_('k-fb').checked && fb) linkList.innerHTML += `<a href="${fb}" target="_blank" rel="noopener noreferrer" class="vc-link-item"><i class="fab fa-facebook" style="color:#1877f2"></i> Facebook Page</a>`;
+            if (_('k-li').checked && li) linkList.innerHTML += `<a href="${li}" target="_blank" rel="noopener noreferrer" class="vc-link-item"><i class="fab fa-linkedin" style="color:#0a66c2"></i> LinkedIn Profile</a>`;
 
             // Custom Extra Links
             app.customLinks.forEach(c => {
                 if (c.title && c.url) {
-                    linkList.innerHTML += `<a href="${c.url}" target="_blank" class="vc-link-item"><i class="fas fa-arrow-up-right-from-square" style="color:#c084fc"></i> ${c.title}</a>`;
+                    linkList.innerHTML += `<a href="${c.url}" target="_blank" rel="noopener noreferrer" class="vc-link-item"><i class="fas fa-arrow-up-right-from-square" style="color:#c084fc"></i> ${c.title}</a>`;
                 }
             });
 
@@ -1398,7 +1400,7 @@ END:VCARD`;
             box-sizing: border-box;
         }
         .tool-seo-guide * { box-sizing: border-box; }
-        .tool-seo-guide h2 {
+        .tool-seo-guide h1, .tool-seo-guide h2 {
             color: #fbbf24;
             font-size: 1.45rem;
             margin: 0 0 8px;
@@ -1474,12 +1476,13 @@ END:VCARD`;
         }
         @media (max-width: 640px) {
             .tool-seo-guide { margin: 24px 12px; padding: 20px 16px; }
-            .tool-seo-guide h2 { font-size: 1.2rem; }
+            .tool-seo-guide h1, .tool-seo-guide h1, .tool-seo-guide h2 { font-size: 1.2rem; }
         }
     </style>
 
     <section class="tool-seo-guide" aria-label="Tool Guide and FAQs">
-        <h2>Digital Business Visiting Card (vCard) Maker</h2>
+                <div class="lang-content" data-lang="en">
+            <h1>Digital Business Visiting Card (vCard) Maker</h1>
         <p class="guide-sub">Design modern digital visiting cards with photo, logo, QR code, and contact details for instant WhatsApp sharing.</p>
         <p>Paper visiting cards often get lost or thrown away, whereas a digital visiting card stays right inside your client's phone. The Digital Business Visiting Card Maker lets you craft a sleek, high-contrast business card with your name, designation, company name, phone, WhatsApp, email, address, and a QR code—ready to share on WhatsApp or print.</p>
         <div class="tool-seo-grid">
@@ -1508,6 +1511,67 @@ END:VCARD`;
             <div class="tool-seo-faq-item"><strong>What does the QR code on the card do?</strong><span>It can encode your contact/WhatsApp or website link so anyone scanning it can reach you quickly.</span></div>
             <div class="tool-seo-faq-item"><strong>Can I update my phone number or address later?</strong><span>Yes, just open the tool, update your details, and download a fresh card in seconds.</span></div>
             <div class="tool-seo-faq-item"><strong>Is any signup required?</strong><span>No, you can design and download your visiting card immediately without logging in.</span></div>
+        </div>
+        </div>
+        <div class="lang-content" data-lang="gu" style="display:none;">
+            <h2>ડિજિટલ બિઝનેસ વિઝિટિંગ કાર્ડ (vCard) મેકર</h2>
+            <p class="guide-sub">ફોટો, લોગો, સંપર્ક નંબર, UPI ID અને સોશિયલ લિંક્સ સાથે આધુનિક ડિજિટલ વિઝિટિંગ કાર્ડ બનાવો.</p>
+            <p>કાગળના વિઝિટિંગ કાર્ડ ઘણીવાર ખોવાઈ જાય છે, જ્યારે ડિજિટલ વિઝિટિંગ કાર્ડ WhatsApp પર તરત મોકલી શકાય છે. આ ટૂલમાં તમે તમારું નામ, વ્યવસાય, ફોન, WhatsApp, સરનામું અને સેવાઓની વિગત ઉમેરીને આકર્ષક કાર્ડ બનાવી શકો છો.</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>આ ટૂલ કોણ વાપરી શકે?</h3>
+                    <ul>
+                    <li>દુકાનદારો, વેપારીઓ અને બિઝનેસ માલિકો</li>
+                    <li>રિયલ એસ્ટેટ, વીમા એજન્ટ અને કન્સલ્ટન્ટ્સ</li>
+                    <li>ફ્રીલાન્સર્સ, ફોટોગ્રાફર અને ટેકનિશિયન</li>
+                    <li>ડોક્ટર્સ, વકીલો અને શિક્ષકો</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>કેવી રીતે વાપરવું? (સ્ટેપ-બાય-સ્ટેપ)</h3>
+                    <ol>
+                    <li>તમારું નામ, હોદ્દો અને બિઝનેસનું નામ દાખલ કરો.</li>
+                    <li>તમારો કોલ નંબર, WhatsApp, ઈમેલ અને દુકાનનું સરનામું ઉમેરો.</li>
+                    <li>મનપસંદ થીમ, લેઆઉટ અને પ્રોફાઇલ ફોટો પસંદ કરો.</li>
+                    <li>Download PNG કરીને નવા ગ્રાહકોને WhatsApp પર શેર કરો.</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>શું કાર્ડ બનાવવા માટે કોઈ લોગિન જરૂરી છે?</strong><span>ના, કોઈ રજીસ્ટ્રેશન વગર તરત કાર્ડ બનાવી શકાય છે.</span></div>
+                <div class="tool-seo-faq-item"><strong>શું હું પછીથી મારો નંબર કે સરનામું બદલી શકું?</strong><span>હા, ટૂલ ખોલીને વિગતો બદલીને નવું કાર્ડ તરત ડાઉનલોડ કરી શકાય છે.</span></div>
+            </div>
+        </div>
+        <div class="lang-content" data-lang="hi" style="display:none;">
+            <h2>डिजिटल बिजनेस विजिटिंग कार्ड (vCard) मेकर</h2>
+            <p class="guide-sub">फोटो, लोगो, संपर्क नंबर, UPI ID और सोशल लिंक के साथ आधुनिक डिजिटल विजिटिंग कार्ड बनाएं।</p>
+            <p>कागज के विजिटिंग कार्ड अक्सर खो जाते हैं, जबकि डिजिटल विजिटिंग कार्ड को आप सीधे WhatsApp पर शेयर कर सकते हैं। इस टूल में अपना नाम, व्यवसाय, फोन, WhatsApp, पता और मुख्य सेवाएं जोड़कर आकर्षक कार्ड तैयार करें।</p>
+            <div class="tool-seo-grid">
+                <div>
+                    <h3>यह टूल कौन उपयोग कर सकता है?</h3>
+                    <ul>
+                    <li>दुकानदार, व्यापारी और बिजनेस मालिक</li>
+                    <li>रियल एस्टेट, बीमा सलाहकार और कंसल्टेंट्स</li>
+                    <li>फ्रीलांसर, फोटोग्राफर और सर्विस प्रोवाइडर</li>
+                    <li>डॉक्टर, वकील और शिक्षक</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>कैसे उपयोग करें? (स्टेप-बाय-स्टेप)</h3>
+                    <ol>
+                    <li>अपना पूरा नाम, पद और व्यवसाय का नाम दर्ज करें।</li>
+                    <li>अपना फोन नंबर, WhatsApp, ईमेल और पता जोड़ें।</li>
+                    <li>पसंदीदा कार्ड थीम, लेआउट और प्रोफाइल फोटो चुनें।</li>
+                    <li>Download PNG करके ग्राहकों को WhatsApp पर भेजें।</li>
+                    </ol>
+                </div>
+            </div>
+            <h3>अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+            <div class="tool-seo-faq">
+                <div class="tool-seo-faq-item"><strong>क्या कार्ड बनाने के लिए लॉगिन जरूरी है?</strong><span>नहीं, बिना किसी अकाउंट या लॉगिन के तुरंत कार्ड बनाया जा सकता है।</span></div>
+                <div class="tool-seo-faq-item"><strong>क्या मैं बाद में नंबर या पता बदल सकता हूं?</strong><span>हां, आप कभी भी जानकारी बदलकर नया कार्ड डाउनलोड कर सकते हैं।</span></div>
+            </div>
         </div>
         <div class="tool-seo-links">
             Explore more: <a href="index.html">All Tools</a> <a href="blog">Business Guides &amp; Blog</a> <a href="about">About Us</a> <a href="contact">Contact Support</a> <a href="privacy">Privacy Policy</a>
