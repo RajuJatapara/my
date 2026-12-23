@@ -888,8 +888,8 @@
                 <img src="assets/img/icon-192.png"
                     style="width: 48px; height: 48px; border-radius: 10px; border: 1px solid #475569;" alt="Logo">
                 <div>
-                    <h3 style="margin:0 0 4px 0; color:#fbbf24; font-size:16px; font-weight: 700;"
-                        data-i18n="pwa_install_title">Install Mobile App / મોબાઇલ એપ ડાઉનલોડ કરો</h3>
+                    <div style="margin:0 0 4px 0; color:#fbbf24; font-size:16px; font-weight: 700;"
+                        data-i18n="pwa_install_title">Install Mobile App / મોબાઇલ એપ ડાઉનલોડ કરો</div>
                     <p style="margin:0; font-size:12px; color:#94a3b8;" data-i18n="pwa_install_desc">Add Digital Tools
                         Hub to your home screen and run it offline anytime.</p>
                 </div>
@@ -934,17 +934,18 @@
         <div class="search-wrap">
             <i class="fas fa-magnifying-glass search-icon"></i>
             <input type="text" class="search-input" id="search-input" oninput="filterTools()"
+                aria-label="Search digital tools"
                 placeholder="Search tools (e.g. પીસાઈ, ભાવ, પગાર, ભાડું, vCard, Invoice, QR)..." data-i18n="search_ph">
         </div>
 
         <!-- CATEGORY PILLS -->
-        <div class="cat-pills">
-            <div class="pill-btn active" onclick="filterCat('all', this)" data-i18n="cat_all">All Tools (13)</div>
-            <div class="pill-btn" onclick="filterCat('village', this)"><i class="fas fa-cogs"></i> Daily Services
+        <div class="cat-pills" role="group" aria-label="Tool categories">
+            <div class="pill-btn active" role="button" tabindex="0" onclick="filterCat('all', this)" data-i18n="cat_all">All Tools (13)</div>
+            <div class="pill-btn" role="button" tabindex="0" onclick="filterCat('village', this)"><i class="fas fa-cogs"></i> Daily Services
             </div>
-            <div class="pill-btn" onclick="filterCat('billing', this)" data-i18n="cat_billing">Invoice & Billing</div>
-            <div class="pill-btn" onclick="filterCat('business', this)" data-i18n="cat_business">Cards & Business</div>
-            <div class="pill-btn" onclick="filterCat('utility', this)" data-i18n="cat_utility">QR & Utilities</div>
+            <div class="pill-btn" role="button" tabindex="0" onclick="filterCat('billing', this)" data-i18n="cat_billing">Invoice & Billing</div>
+            <div class="pill-btn" role="button" tabindex="0" onclick="filterCat('business', this)" data-i18n="cat_business">Cards & Business</div>
+            <div class="pill-btn" role="button" tabindex="0" onclick="filterCat('utility', this)" data-i18n="cat_utility">QR & Utilities</div>
         </div>
     </div>
 
@@ -1251,39 +1252,39 @@
 
             <!-- English Section -->
             <div class="lang-content" data-lang="en">
-                <h3
+                <h2
                     style="font-size: 18px; font-weight: 800; color: #fbbf24; margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">
                     <i class="fas fa-circle-info"></i> Welcome to Digital Tools Hub Guide
-                </h3>
+                </h2>
                 <div
                     style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; text-align: left;">
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 What is
-                            Digital Tools Hub?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 What is
+                            Digital Tools Hub?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">Digital Tools Hub is a
                             focused suite of 13 free utility tools designed for shopkeepers, traders, farmers, and
                             small businesses. We provide fast invoice generators, cash memos, digital visiting cards,
                             salary slips, QR codes, and calculations in Gujarati, Hindi, and English.</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 Is My Data
-                            Secure?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 Is My Data
+                            Secure?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">Yes, 100%! All calculations,
                             document generations, and image designs are processed locally inside your web browser. We do
                             NOT save or upload your private business inputs or client lists to any external databases.
                         </p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 Does it
-                            Work Offline?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 Does it
+                            Work Offline?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">Yes, completely! Thanks to our
                             advanced Progressive Web App (PWA) integration and offline service worker cache, once you
                             load this website, you can add it to your mobile screen and use all 13 tools offline without
                             internet.</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 How do I
-                            Save my Files?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 How do I
+                            Save my Files?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">Simply fill in the form fields
                             on the left side of any tool page, verify the layout in the live preview on the right, and
                             click the "Print PDF" or "Download Image" button to export and print A4 sheets or share on
@@ -1294,15 +1295,15 @@
 
             <!-- Gujarati Section -->
             <div class="lang-content" data-lang="gu" style="display:none;">
-                <h3
+                <h2
                     style="font-size: 18px; font-weight: 800; color: #fbbf24; margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">
                     <i class="fas fa-circle-info"></i> ડિજિટલ ટૂલ્સ હબ માર્ગદર્શિકા
-                </h3>
+                </h2>
                 <div
                     style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; text-align: left;">
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 ડિજિટલ
-                            ટૂલ્સ હબ શું છે?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 ડિજિટલ
+                            ટૂલ્સ હબ શું છે?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">ડિજિટલ ટૂલ્સ હબ એ વેપારીઓ,
                             ખેડૂતો અને નાના વ્યવસાયો માટે ૧૩ મફત ઓનલાઇન સાધનોનો સંગ્રહ છે. અહીં તમે જીએસટી બિલ,
                             કેશ મેમો, વિઝિટિંગ કાર્ડ, સેલેરી સ્લિપ, QR કોડ અને વ્યાજની ગણતરી માતૃભાષા ગુજરાતીમાં ખૂબ જ
@@ -1310,22 +1311,22 @@
                             છો.</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 શું મારો
-                            ડેટા સુરક્ષિત છે?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 શું મારો
+                            ડેટા સુરક્ષિત છે?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">હા, ૧૦૦% સુરક્ષિત છે! તમારા બિલ,
                             ગ્રાહકની યાદી કે વ્યાજના આંકડાઓ ક્યાંય ઓનલાઇન સેવ થતા નથી. બધી જ ગણતરી અને ડિઝાઇન તમારા
                             પોતાના મોબાઈલ કે કમ્પ્યુટર બ્રાઉઝરમાં સ્થાનિક રીતે થાય છે.</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 શું તે
-                            ઇન્ટરનેટ વગર ચાલશે?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 શું તે
+                            ઇન્ટરનેટ વગર ચાલશે?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">હા, ચોક્કસ! અમારી એડવાન્સ PWA
                             ટેકનોલોજી અને ઓફલાઇન સર્વિસ વર્કર સપોર્ટને કારણે, એકવાર વેબસાઇટ લોડ થયા પછી તમે તેને સ્ક્રીન
                             પર સેવ કરીને નેટ વગર પણ વાપરી શકો છો.</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 ફાઈલ કઈ
-                            રીતે ડાઉનલોડ કરવી?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 ફાઈલ કઈ
+                            રીતે ડાઉનલોડ કરવી?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">માત્ર ડાબી બાજુના ફોર્મમાં તમારી
                             વિગતો ભરો, જમણી બાજુના લાઈવ પ્રિવ્યુમાં ચેક કરો, અને 'Print PDF' અથવા 'Download Image' બટન
                             દબાવીને વોટ્સએપ પર શેર કરો અથવા પ્રિન્ટ કરો.</p>
@@ -1335,15 +1336,15 @@
 
             <!-- Hindi Section -->
             <div class="lang-content" data-lang="hi" style="display:none;">
-                <h3
+                <h2
                     style="font-size: 18px; font-weight: 800; color: #fbbf24; margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">
                     <i class="fas fa-circle-info"></i> डिजिटल टूल्स हब मार्गदर्शिका
-                </h3>
+                </h2>
                 <div
                     style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; text-align: left;">
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 डिजिटल
-                            टूल्स क्या है?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🚀 डिजिटल
+                            टूल्स क्या है?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">डिजिटल टूल्स हब व्यापारियों,
                             किसानों और छोटे व्यवसायों के लिए 13 मुफ्त ऑनलाइन टूल्स का संग्रह है। यहां आप जीएसटी बिल,
                             कैश मेमो, विजिटिंग कार्ड, सैलरी स्लिप और ब्याज की गणना हिंदी, गुजराती और अंग्रेजी में तुरंत
@@ -1351,22 +1352,22 @@
                             हैं।</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 क्या मेरा
-                            डेटा सुरक्षित है?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🔒 क्या मेरा
+                            डेटा सुरक्षित है?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">जी हां, बिल्कुल! आपके बिल,
                             ग्राहक सूची या ब्याज के आंकड़े कहीं भी ऑनलाइन सर्वर पर सेव नहीं होते हैं। सभी गणना और डिजाइन
                             आपके मोबाइल या कंप्यूटर ब्राउज़र में स्थानीय रूप से सुरक्षित रूप से प्रोसेस होती है।</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 क्या यह
-                            इंटरनेट के बिना चलेगा?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">🛜 क्या यह
+                            इंटरनेट के बिना चलेगा?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">हां, बिल्कुल! हमारी उन्नत PWA
                             तकनीक और ऑफलाइन सर्विस वर्कर सपोर्ट की वजह से, एक बार वेबसाइट लोड होने के बाद आप इसे मोबाइल
                             स्क्रीन पर इंस्टॉल कर बिना नेट के भी इस्तेमाल कर सकते हैं।</p>
                     </div>
                     <div>
-                        <h4 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 फाइल को
-                            कैसे सेव करें?</h4>
+                        <h3 style="font-size: 13.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">📑 फाइल को
+                            कैसे सेव करें?</h3>
                         <p style="font-size: 11.5px; color: #94a3b8; line-height: 1.6;">बस बाएं तरफ के फॉर्म में विवरण
                             भरें, दाईं ओर लाइव प्रीव्यू की जांच करें, और 'Print PDF' या 'Download Image' बटन पर क्लिक
                             करके व्हाट्सएप पर शेयर करें या प्रिंट करें।</p>
@@ -1392,8 +1393,8 @@
                     <span
                         style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); padding: 3px 10px; border-radius: 12px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;"
                         data-i18n="creator_tag">👑 FOUNDER & LEAD DEVELOPER</span>
-                    <h3 style="font-size: 17px; font-weight: 900; color: #fff; margin: 4px 0 2px 0;"
-                        data-i18n="creator_name">Raju Jatapara</h3>
+                    <h2 style="font-size: 17px; font-weight: 900; color: #fff; margin: 4px 0 2px 0;"
+                        data-i18n="creator_name">Raju Jatapara</h2>
                     <p style="font-size: 11px; color: #94a3b8; font-weight: 600;" data-i18n="creator_role">Creator of
                         Digital Tools Hub</p>
                 </div>
